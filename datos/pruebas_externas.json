@@ -1,0 +1,190 @@
+{
+ "descripcion": "Prueba externa: turnos de las 12 conversaciones del Avance 1 (excluidos del entrenamiento) y 15 consultas fuera de dominio nunca vistas.",
+ "avance1": [
+  {
+   "texto": "Hola, buenas tardes",
+   "esperada": "saludo"
+  },
+  {
+   "texto": "¿Qué servicios ofrecen?",
+   "esperada": "servicios_general"
+  },
+  {
+   "texto": "Muchas gracias, hasta luego",
+   "esperada": "despedida"
+  },
+  {
+   "texto": "Buenos días",
+   "esperada": "saludo"
+  },
+  {
+   "texto": "Necesito una campaña de comunicación interna para los empleados de planta",
+   "esperada": "comunicacion_corporativa"
+  },
+  {
+   "texto": "¿Cómo trabajan?",
+   "esperada": "proceso_brief"
+  },
+  {
+   "texto": "Gracias",
+   "esperada": "agradecimiento"
+  },
+  {
+   "texto": "Queremos crear nuestra marca y el logotipo",
+   "esperada": "branding"
+  },
+  {
+   "texto": "¿Cuánto cuesta?",
+   "esperada": "cotizacion"
+  },
+  {
+   "texto": "Sí, por favor",
+   "esperada": "afirmacion"
+  },
+  {
+   "texto": "Busco dirección creativa para que todas nuestras piezas sean coherentes",
+   "esperada": "estrategia_visual"
+  },
+  {
+   "texto": "¿Con quién han trabajado?",
+   "esperada": "experiencia_clientes"
+  },
+  {
+   "texto": "Excelente, es todo",
+   "esperada": "despedida"
+  },
+  {
+   "texto": "Hola",
+   "esperada": "saludo"
+  },
+  {
+   "texto": "Necesitamos un video institucional y contenido para redes sociales",
+   "esperada": "contenido_audiovisual"
+  },
+  {
+   "texto": "¿Cuánto tiempo tardan?",
+   "esperada": "tiempos"
+  },
+  {
+   "texto": "Estamos organizando un evento corporativo por el aniversario de la empresa",
+   "esperada": "eventos"
+  },
+  {
+   "texto": "¿Qué necesito para empezar?",
+   "esperada": "proceso_brief"
+  },
+  {
+   "texto": "Quiero agendar una reunión con un asesor",
+   "esperada": "contacto_agenda"
+  },
+  {
+   "texto": "Hola, ¿hacen displays y exhibidores para punto de venta?",
+   "esperada": "impresos_pop"
+  },
+  {
+   "texto": "¿Cuál es el precio de un exhibidor?",
+   "esperada": "cotizacion"
+  },
+  {
+   "texto": "No por ahora, gracias",
+   "esperada": "agradecimiento"
+  },
+  {
+   "texto": "¿Hacen relaciones públicas?",
+   "esperada": "servicio_no_ofrecido"
+  },
+  {
+   "texto": "¿Y activaciones BTL?",
+   "esperada": "servicio_no_ofrecido"
+  },
+  {
+   "texto": "Entonces me interesa branding",
+   "esperada": "branding"
+  },
+  {
+   "texto": "Necesito diseño de interiores para nuestras oficinas",
+   "esperada": "interiorismo_atenea"
+  },
+  {
+   "texto": "Gracias, adiós",
+   "esperada": "despedida"
+  },
+  {
+   "texto": "Quiero una cotisacion",
+   "esperada": "cotizacion"
+  },
+  {
+   "texto": "¿Ofresen fotografia?",
+   "esperada": "contenido_audiovisual"
+  },
+  {
+   "texto": "Bye",
+   "esperada": "despedida"
+  },
+  {
+   "texto": "¿Qué clima hará mañana?",
+   "esperada": "fuera_de_dominio"
+  },
+  {
+   "texto": "¿Venden computadoras?",
+   "esperada": "fuera_de_dominio"
+  },
+  {
+   "texto": "Ok, ¿qué servicios tienen?",
+   "esperada": "servicios_general"
+  },
+  {
+   "texto": "No quiero un logo, quiero un video",
+   "esperada": "contenido_audiovisual"
+  },
+  {
+   "texto": "Necesito branding, un evento y material impreso, ¿cuánto cuesta todo?",
+   "esperada": "cotizacion"
+  },
+  {
+   "texto": "Sí, agendemos",
+   "esperada": "contacto_agenda"
+  },
+  {
+   "texto": "Gracias, es todo",
+   "esperada": "despedida"
+  },
+  {
+   "texto": "Quiero que la gente reconozca mi empresa",
+   "esperada": "branding"
+  },
+  {
+   "texto": "¿Cuánto cuesta el branding?",
+   "esperada": "cotizacion"
+  },
+  {
+   "texto": "¿Y eso cuánto tarda?",
+   "esperada": "tiempos"
+  },
+  {
+   "texto": "No me gustó mi logo actual, ¿pueden renovarlo?",
+   "esperada": "branding"
+  },
+  {
+   "texto": "Do you offer video production?",
+   "esperada": "contenido_audiovisual"
+  }
+ ],
+ "fuera_de_dominio": [
+  "¿Qué clima hará mañana?",
+  "¿Venden computadoras?",
+  "¿Quién ganó el partido?",
+  "Recomiéndame un restaurante",
+  "¿Cuál es la capital de Francia?",
+  "Necesito un plomero",
+  "¿Venden seguros de auto?",
+  "Quiero comprar un celular",
+  "¿Hacen tareas de matemáticas?",
+  "¿Cuánto está el dólar?",
+  "Busco trabajo de chofer",
+  "¿Tienen pizzas?",
+  "Me duele la cabeza",
+  "¿Qué hora es en Japón?",
+  "Quiero rentar un departamento"
+ ]
+}

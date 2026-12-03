@@ -1,0 +1,1258 @@
+{
+ "fecha": "2026-11-29 16:09",
+ "url": "API local (waitress)",
+ "casos": [
+  {
+   "id": "P01",
+   "caso": "Texto conocido",
+   "entrada": "Queremos renovar el logotipo de la empresa",
+   "esperado": "Intención branding y respuesta de Branding",
+   "obtenido": "branding (SVM, 0.794) · D5",
+   "http": 200,
+   "ms": 60.4,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": false,
+      "motivo": "texto menciona logotipo; imagen = —",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": false,
+      "motivo": "sin imagen",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención branding no es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": false,
+      "motivo": "sin imagen",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "0 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": true,
+      "motivo": "intención branding",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "alternativas_texto": [
+     {
+      "intencion": "branding",
+      "probabilidad": 0.794
+     },
+     {
+      "intencion": "contenido_audiovisual",
+      "probabilidad": 0.036
+     },
+     {
+      "intencion": "servicios_general",
+      "probabilidad": 0.027
+     }
+    ],
+    "confianza_texto": 0.794,
+    "decision": "D5",
+    "estado": {
+     "accion_pendiente": null,
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": "Branding"
+     },
+     "fallos_seguidos": 0,
+     "servicios": [
+      "Branding"
+     ],
+     "turnos": 1
+    },
+    "fuente": "SVM",
+    "id_solicitud": "cf6f426ac3",
+    "intencion": "branding",
+    "raices": [
+     "quer",
+     "renov",
+     "logotip",
+     "empres"
+    ],
+    "respuesta": "Branding: creación y renovación de marcas: estrategia, naming, identidad visual y manual de marca. ¿Es una marca nueva o la renovación de una existente?",
+    "tiempos": {
+     "agente_total_ms": 54.5,
+     "nlp_ms": 54.4
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "NLP → branding (SVM, confianza 0.79)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: no aplica — texto menciona logotipo; imagen = —"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: no aplica — sin imagen"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: no aplica — intención branding no es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: no aplica — sin imagen"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 0 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: aplica — intención branding"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D5 (responder intención)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P02a",
+   "caso": "Foto válida · logotipo",
+   "entrada": "— + imagen",
+   "esperado": "Clase logotipo y servicio correspondiente",
+   "obtenido": "logotipo (0.967) · D4",
+   "http": 200,
+   "ms": 121.0,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": false,
+      "motivo": "texto menciona ningún espacio; imagen = logotipo",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": false,
+      "motivo": "confianza visual 0.97 vs umbral 0.60",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención — no es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": true,
+      "motivo": "imagen con confianza suficiente",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "0 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención None",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "clase": "logotipo",
+    "confianza_imagen": 0.967,
+    "confianza_segunda": 0.017,
+    "decision": "D4",
+    "estado": {
+     "accion_pendiente": "ofrecer_agenda",
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": "Branding"
+     },
+     "fallos_seguidos": 0,
+     "servicios": [
+      "Branding"
+     ],
+     "turnos": 1
+    },
+    "id_solicitud": "9c049e99f2",
+    "respuesta": "En la imagen identifico un logotipo (confianza 97%). Eso corresponde a Branding. ¿Buscas renovarlo, crear una marca nueva o construir un manual de marca a partir de él?",
+    "segunda_clase": "punto_de_venta",
+    "tiempos": {
+     "agente_total_ms": 116.7,
+     "vision_ms": 116.7
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "Visión → logotipo (confianza 0.97; 2.ª opción punto_de_venta 0.02)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: no aplica — texto menciona ningún espacio; imagen = logotipo"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: no aplica — confianza visual 0.97 vs umbral 0.60"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: no aplica — intención — no es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: aplica — imagen con confianza suficiente"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 0 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: no aplica — intención None"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D4 (interpretar imagen)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P02b",
+   "caso": "Foto válida · punto_de_venta",
+   "entrada": "— + imagen",
+   "esperado": "Clase punto_de_venta y servicio correspondiente",
+   "obtenido": "punto_de_venta (0.968) · D4",
+   "http": 200,
+   "ms": 113.7,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": false,
+      "motivo": "texto menciona ningún espacio; imagen = punto_de_venta",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": false,
+      "motivo": "confianza visual 0.97 vs umbral 0.60",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención — no es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": true,
+      "motivo": "imagen con confianza suficiente",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "0 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención None",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "clase": "punto_de_venta",
+    "confianza_imagen": 0.968,
+    "confianza_segunda": 0.029,
+    "decision": "D4",
+    "estado": {
+     "accion_pendiente": "ofrecer_agenda",
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": "Print & POP"
+     },
+     "fallos_seguidos": 0,
+     "servicios": [
+      "Print & POP"
+     ],
+     "turnos": 1
+    },
+    "id_solicitud": "94fbcaf502",
+    "respuesta": "En la imagen identifico un punto de venta (confianza 97%). Eso corresponde a Print & POP. ¿Necesitas displays, exhibidores, señalización o empaque para ese espacio?",
+    "segunda_clase": "oficina",
+    "tiempos": {
+     "agente_total_ms": 109.7,
+     "vision_ms": 109.7
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "Visión → punto_de_venta (confianza 0.97; 2.ª opción oficina 0.03)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: no aplica — texto menciona ningún espacio; imagen = punto_de_venta"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: no aplica — confianza visual 0.97 vs umbral 0.60"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: no aplica — intención — no es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: aplica — imagen con confianza suficiente"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 0 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: no aplica — intención None"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D4 (interpretar imagen)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P02c",
+   "caso": "Foto válida · espacio_evento",
+   "entrada": "— + imagen",
+   "esperado": "Clase espacio_evento y servicio correspondiente",
+   "obtenido": "espacio_evento (1.0) · D4",
+   "http": 200,
+   "ms": 126.5,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": false,
+      "motivo": "texto menciona ningún espacio; imagen = espacio_evento",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": false,
+      "motivo": "confianza visual 1.00 vs umbral 0.60",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención — no es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": true,
+      "motivo": "imagen con confianza suficiente",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "0 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención None",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "clase": "espacio_evento",
+    "confianza_imagen": 1.0,
+    "confianza_segunda": 0.0,
+    "decision": "D4",
+    "estado": {
+     "accion_pendiente": "ofrecer_agenda",
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": "Events"
+     },
+     "fallos_seguidos": 0,
+     "servicios": [
+      "Events"
+     ],
+     "turnos": 1
+    },
+    "id_solicitud": "0b57130273",
+    "respuesta": "En la imagen identifico un espacio para eventos (auditorio, sala o escenario) (confianza 100%). Eso corresponde a Events. ¿Qué tipo de evento planeas, para qué fecha y cuántos asistentes?",
+    "segunda_clase": "punto_de_venta",
+    "tiempos": {
+     "agente_total_ms": 122.4,
+     "vision_ms": 122.3
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "Visión → espacio_evento (confianza 1.00; 2.ª opción punto_de_venta 0.00)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: no aplica — texto menciona ningún espacio; imagen = espacio_evento"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: no aplica — confianza visual 1.00 vs umbral 0.60"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: no aplica — intención — no es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: aplica — imagen con confianza suficiente"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 0 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: no aplica — intención None"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D4 (interpretar imagen)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P02d",
+   "caso": "Foto válida · oficina",
+   "entrada": "— + imagen",
+   "esperado": "Clase oficina y servicio correspondiente",
+   "obtenido": "oficina (0.985) · D4",
+   "http": 200,
+   "ms": 118.2,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": false,
+      "motivo": "texto menciona ningún espacio; imagen = oficina",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": false,
+      "motivo": "confianza visual 0.98 vs umbral 0.60",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención — no es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": true,
+      "motivo": "imagen con confianza suficiente",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "0 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención None",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "clase": "oficina",
+    "confianza_imagen": 0.985,
+    "confianza_segunda": 0.015,
+    "decision": "D4",
+    "estado": {
+     "accion_pendiente": "ofrecer_agenda",
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": "Atenea 369 (diseño de interiores)"
+     },
+     "fallos_seguidos": 0,
+     "servicios": [
+      "Atenea 369 (diseño de interiores)"
+     ],
+     "turnos": 1
+    },
+    "id_solicitud": "433c313977",
+    "respuesta": "En la imagen identifico un espacio de oficina (confianza 98%). Eso corresponde a Atenea 369 (diseño de interiores). El diseño de espacios lo atiende nuestra marca hermana Atenea 369. ¿Quieres que canalice tu solicitud con su equipo?",
+    "segunda_clase": "punto_de_venta",
+    "tiempos": {
+     "agente_total_ms": 114.3,
+     "vision_ms": 114.2
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "Visión → oficina (confianza 0.98; 2.ª opción punto_de_venta 0.01)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: no aplica — texto menciona ningún espacio; imagen = oficina"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: no aplica — confianza visual 0.98 vs umbral 0.60"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: no aplica — intención — no es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: aplica — imagen con confianza suficiente"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 0 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: no aplica — intención None"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D4 (interpretar imagen)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P03",
+   "caso": "Texto + foto",
+   "entrada": "¿Cuánto cuesta un evento en este lugar? + imagen",
+   "esperado": "Respuesta coordinada: Events + política de cotización (D3)",
+   "obtenido": "D3 · espacio_evento + cotizacion",
+   "http": 200,
+   "ms": 112.7,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": false,
+      "motivo": "texto menciona ningún espacio; imagen = espacio_evento",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": false,
+      "motivo": "confianza visual 1.00 vs umbral 0.60",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": true,
+      "motivo": "intención cotizacion es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": true,
+      "motivo": "imagen con confianza suficiente",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "0 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": true,
+      "motivo": "intención cotizacion",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "alternativas_texto": [
+     {
+      "intencion": "cotizacion",
+      "probabilidad": 0.683
+     },
+     {
+      "intencion": "eventos",
+      "probabilidad": 0.211
+     },
+     {
+      "intencion": "fuera_de_dominio",
+      "probabilidad": 0.029
+     }
+    ],
+    "clase": "espacio_evento",
+    "confianza_imagen": 1.0,
+    "confianza_segunda": 0.0,
+    "confianza_texto": 0.683,
+    "decision": "D3",
+    "estado": {
+     "accion_pendiente": "ofrecer_agenda",
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": "Events"
+     },
+     "fallos_seguidos": 0,
+     "servicios": [
+      "Events"
+     ],
+     "turnos": 1
+    },
+    "fuente": "SVM",
+    "id_solicitud": "1b6f3520c1",
+    "intencion": "cotizacion",
+    "raices": [
+     "cuant",
+     "cuest",
+     "event",
+     "lug"
+    ],
+    "respuesta": "En la imagen identifico un espacio para eventos (auditorio, sala o escenario) (confianza 100%). Eso corresponde a Events. Cada cotización se construye a la medida del alcance, por eso no manejamos precios de lista. Con un brief breve preparamos una propuesta con cronograma y costo. ¿Quieres que agendemos una llamada para levantarlo?",
+    "segunda_clase": "punto_de_venta",
+    "tiempos": {
+     "agente_total_ms": 108.5,
+     "nlp_ms": 7.4,
+     "vision_ms": 100.9
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "NLP → cotizacion (SVM, confianza 0.68)"
+     },
+     {
+      "capa": "percepción",
+      "paso": "Visión → espacio_evento (confianza 1.00; 2.ª opción punto_de_venta 0.00)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: no aplica — texto menciona ningún espacio; imagen = espacio_evento"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: no aplica — confianza visual 1.00 vs umbral 0.60"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: aplica — intención cotizacion es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: aplica — imagen con confianza suficiente"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 0 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: aplica — intención cotizacion"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D3 (combinar imagen + intención)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P04",
+   "caso": "Sin entrada",
+   "entrada": "  ",
+   "esperado": "HTTP 400 con advertencia comprensible",
+   "obtenido": "400 · Escribe una consulta o adjunta una imagen.",
+   "http": 400,
+   "ms": 2.6,
+   "estado": "aprobado",
+   "_json": {
+    "error": "Escribe una consulta o adjunta una imagen.",
+    "id_solicitud": "3337b2c829",
+    "tipo": "sin_entrada"
+   }
+  },
+  {
+   "id": "P05",
+   "caso": "Archivo inválido",
+   "entrada": "mira esto + imagen",
+   "esperado": "Rechazo controlado (R2)",
+   "obtenido": "400 · No pude analizar la imagen: El archivo no es una imagen válida.",
+   "http": 400,
+   "ms": 29.7,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_texto": [
+     {
+      "intencion": "compartir_imagen",
+      "probabilidad": 0.624
+     },
+     {
+      "intencion": "afirmacion",
+      "probabilidad": 0.069
+     },
+     {
+      "intencion": "despedida",
+      "probabilidad": 0.065
+     }
+    ],
+    "confianza_texto": 0.624,
+    "decision": "R2",
+    "error": "imagen_invalida",
+    "estado": {
+     "accion_pendiente": null,
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": null
+     },
+     "fallos_seguidos": 0,
+     "servicios": [],
+     "turnos": 1
+    },
+    "fuente": "SVM",
+    "id_solicitud": "bef816428e",
+    "intencion": "compartir_imagen",
+    "raices": [
+     "mir"
+    ],
+    "respuesta": "No pude analizar la imagen: El archivo no es una imagen válida.",
+    "tiempos": {
+     "agente_total_ms": 26.7,
+     "nlp_ms": 6.8
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "NLP → compartir_imagen (SVM, confianza 0.62)"
+     },
+     {
+      "capa": "reactiva",
+      "paso": "R2 · imagen rechazada: El archivo no es una imagen válida."
+     }
+    ]
+   }
+  },
+  {
+   "id": "P05b",
+   "caso": "Formato no admitido (GIF)",
+   "entrada": "— + imagen",
+   "esperado": "Rechazo controlado",
+   "obtenido": "400 · No pude analizar la imagen: Formato GIF no admitido. Usa JPG, PNG o WEBP.",
+   "http": 400,
+   "ms": 3.0,
+   "estado": "aprobado",
+   "_json": {
+    "decision": "R2",
+    "error": "imagen_invalida",
+    "estado": {
+     "accion_pendiente": null,
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": null
+     },
+     "fallos_seguidos": 0,
+     "servicios": [],
+     "turnos": 1
+    },
+    "id_solicitud": "0ccc750265",
+    "respuesta": "No pude analizar la imagen: Formato GIF no admitido. Usa JPG, PNG o WEBP.",
+    "tiempos": {
+     "agente_total_ms": 0.2
+    },
+    "traza": [
+     {
+      "capa": "reactiva",
+      "paso": "R2 · imagen rechazada: Formato GIF no admitido. Usa JPG, PNG o WEBP."
+     }
+    ]
+   }
+  },
+  {
+   "id": "P06",
+   "caso": "Archivo mayor a 5 MB",
+   "entrada": "— + imagen",
+   "esperado": "HTTP 413",
+   "obtenido": "413 · El archivo supera el máximo de 5 MB.",
+   "http": 413,
+   "ms": 17.4,
+   "estado": "aprobado",
+   "_json": {
+    "error": "El archivo supera el máximo de 5 MB.",
+    "id_solicitud": "adb9dd1ce1",
+    "tipo": "archivo_grande"
+   }
+  },
+  {
+   "id": "P07",
+   "caso": "Foto ambigua (baja confianza)",
+   "entrada": "— + imagen",
+   "esperado": "Advertencia de incertidumbre con 2 opciones (D2)",
+   "obtenido": "D2 · punto_de_venta 0.572 / espacio_evento 0.303",
+   "http": 200,
+   "ms": 89.3,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": false,
+      "motivo": "texto menciona ningún espacio; imagen = punto_de_venta",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": true,
+      "motivo": "confianza visual 0.57 vs umbral 0.60",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención — no es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": true,
+      "motivo": "imagen con confianza suficiente",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "0 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención None",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "clase": "punto_de_venta",
+    "confianza_imagen": 0.572,
+    "confianza_segunda": 0.303,
+    "decision": "D2",
+    "estado": {
+     "accion_pendiente": "confirmar_clase",
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": null
+     },
+     "fallos_seguidos": 0,
+     "servicios": [],
+     "turnos": 1
+    },
+    "id_solicitud": "605c66ef5c",
+    "respuesta": "No estoy segura de lo que muestra la imagen: podría ser un punto de venta (57%) o un espacio para eventos (auditorio, sala o escenario) (30%). ¿Me confirmas cuál es, me compartes otra foto o prefieres que la revise un consultor?",
+    "segunda_clase": "espacio_evento",
+    "tiempos": {
+     "agente_total_ms": 86.0,
+     "vision_ms": 85.9
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "Visión → punto_de_venta (confianza 0.57; 2.ª opción espacio_evento 0.30)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: no aplica — texto menciona ningún espacio; imagen = punto_de_venta"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: aplica — confianza visual 0.57 vs umbral 0.60"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: no aplica — intención — no es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: aplica — imagen con confianza suficiente"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 0 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: no aplica — intención None"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D2 (confirmar por baja confianza visual)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P07b",
+   "caso": "Texto contradice la foto",
+   "entrada": "Les comparto una imagen de nuestra tienda + imagen",
+   "esperado": "Pedir confirmación antes de canalizar (D1)",
+   "obtenido": "D1 · imagen oficina 0.985",
+   "http": 200,
+   "ms": 100.4,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": true,
+      "motivo": "texto menciona punto_de_venta; imagen = oficina",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": false,
+      "motivo": "confianza visual 0.98 vs umbral 0.60",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención compartir_imagen no es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": true,
+      "motivo": "imagen con confianza suficiente",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "0 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": true,
+      "motivo": "intención compartir_imagen",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "alternativas_texto": [
+     {
+      "intencion": "compartir_imagen",
+      "probabilidad": 0.848
+     },
+     {
+      "intencion": "impresos_pop",
+      "probabilidad": 0.027
+     },
+     {
+      "intencion": "servicio_no_ofrecido",
+      "probabilidad": 0.018
+     }
+    ],
+    "clase": "oficina",
+    "confianza_imagen": 0.985,
+    "confianza_segunda": 0.015,
+    "confianza_texto": 0.848,
+    "decision": "D1",
+    "estado": {
+     "accion_pendiente": "confirmar_clase",
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": null
+     },
+     "fallos_seguidos": 0,
+     "servicios": [],
+     "turnos": 1
+    },
+    "fuente": "SVM",
+    "id_solicitud": "d53ac1629c",
+    "intencion": "compartir_imagen",
+    "raices": [
+     "compart",
+     "imag",
+     "tiend"
+    ],
+    "respuesta": "Mencionas un punto de venta, pero en la imagen identifico un espacio de oficina (confianza 98%). Para canalizarte bien, ¿me confirmas cuál es? Si es un punto de venta, lo atendemos en Print & POP; si es un espacio de oficina, en Atenea 369 (diseño de interiores).",
+    "segunda_clase": "punto_de_venta",
+    "tiempos": {
+     "agente_total_ms": 96.6,
+     "nlp_ms": 7.3,
+     "vision_ms": 89.2
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "NLP → compartir_imagen (SVM, confianza 0.85)"
+     },
+     {
+      "capa": "percepción",
+      "paso": "Visión → oficina (confianza 0.98; 2.ª opción punto_de_venta 0.01)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: aplica — texto menciona punto_de_venta; imagen = oficina"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: no aplica — confianza visual 0.98 vs umbral 0.60"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: no aplica — intención compartir_imagen no es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: aplica — imagen con confianza suficiente"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 0 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: aplica — intención compartir_imagen"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D1 (confirmar conflicto texto-imagen)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P09",
+   "caso": "Clave de API incorrecta",
+   "entrada": "hola",
+   "esperado": "HTTP 401",
+   "obtenido": "401 · No autorizado. Falta o es incorrecta la clave X-API-Key.",
+   "http": 401,
+   "ms": 2.2,
+   "estado": "aprobado",
+   "_json": {
+    "error": "No autorizado. Falta o es incorrecta la clave X-API-Key."
+   }
+  },
+  {
+   "id": "P10",
+   "caso": "Fuera de dominio",
+   "entrada": "¿Me recomiendas una aseguradora para mi coche?",
+   "esperado": "No se atiende como consulta del negocio",
+   "obtenido": "fuera_de_dominio · D5",
+   "http": 200,
+   "ms": 10.2,
+   "estado": "aprobado",
+   "_json": {
+    "alternativas_agente": [
+     {
+      "aplica": false,
+      "motivo": "texto menciona ningún espacio; imagen = —",
+      "nombre": "confirmar conflicto texto-imagen",
+      "regla": "D1"
+     },
+     {
+      "aplica": false,
+      "motivo": "sin imagen",
+      "nombre": "confirmar por baja confianza visual",
+      "regla": "D2"
+     },
+     {
+      "aplica": false,
+      "motivo": "intención fuera_de_dominio no es informativa",
+      "nombre": "combinar imagen + intención",
+      "regla": "D3"
+     },
+     {
+      "aplica": false,
+      "motivo": "sin imagen",
+      "nombre": "interpretar imagen",
+      "regla": "D4"
+     },
+     {
+      "aplica": false,
+      "motivo": "1 turno(s) seguido(s) sin entender",
+      "nombre": "escalar a humano",
+      "regla": "D6"
+     },
+     {
+      "aplica": true,
+      "motivo": "intención fuera_de_dominio",
+      "nombre": "responder intención",
+      "regla": "D5"
+     }
+    ],
+    "alternativas_texto": [
+     {
+      "intencion": "fuera_de_dominio",
+      "probabilidad": 0.753
+     },
+     {
+      "intencion": "contacto_agenda",
+      "probabilidad": 0.052
+     },
+     {
+      "intencion": "comunicacion_corporativa",
+      "probabilidad": 0.025
+     }
+    ],
+    "confianza_texto": 0.753,
+    "decision": "D5",
+    "estado": {
+     "accion_pendiente": null,
+     "brief": {
+      "contacto": false,
+      "fecha": false,
+      "servicio": null
+     },
+     "fallos_seguidos": 1,
+     "servicios": [],
+     "turnos": 1
+    },
+    "fuente": "SVM",
+    "id_solicitud": "9ae27e99fb",
+    "intencion": "fuera_de_dominio",
+    "raices": [
+     "recomiend",
+     "asegur",
+     "coch"
+    ],
+    "respuesta": "Esa consulta queda fuera de lo que atiende Artroom 369. Puedo orientarte sobre servicios, proceso de trabajo, cotizaciones, tiempos, experiencia o contacto con un consultor.",
+    "tiempos": {
+     "agente_total_ms": 7.7,
+     "nlp_ms": 7.6
+    },
+    "traza": [
+     {
+      "capa": "percepción",
+      "paso": "NLP → fuera_de_dominio (SVM, confianza 0.75)"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D1 · confirmar conflicto texto-imagen: no aplica — texto menciona ningún espacio; imagen = —"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D2 · confirmar por baja confianza visual: no aplica — sin imagen"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D3 · combinar imagen + intención: no aplica — intención fuera_de_dominio no es informativa"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D4 · interpretar imagen: no aplica — sin imagen"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D6 · escalar a humano: no aplica — 1 turno(s) seguido(s) sin entender"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "D5 · responder intención: aplica — intención fuera_de_dominio"
+     },
+     {
+      "capa": "deliberativa",
+      "paso": "Decisión: D5 (responder intención)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "P11",
+   "caso": "Conversación completa (5 turnos)",
+   "entrada": "video → tiempos → fecha → sí → correo",
+   "esperado": "Brief con servicio, fecha y contacto entregado al consultor",
+   "obtenido": "D5→D5→D5→D5→R3 · brief_entregado",
+   "http": 200,
+   "ms": 36.8,
+   "estado": "aprobado"
+  },
+  {
+   "id": "P12",
+   "caso": "Monitoreo",
+   "entrada": "—",
+   "esperado": "Contadores y latencias",
+   "obtenido": "19 solicitudes registradas",
+   "http": 200,
+   "ms": 1.8,
+   "estado": "aprobado",
+   "_json": {
+    "decisiones_agente": {
+     "D1": 1,
+     "D2": 1,
+     "D3": 1,
+     "D4": 4,
+     "D5": 6,
+     "R2": 2,
+     "R3": 1
+    },
+    "errores": {
+     "archivo_grande": 1,
+     "imagen_invalida": 2,
+     "no_autorizado": 1,
+     "sin_entrada": 1
+    },
+    "estados_http": {
+     "200": 14,
+     "400": 3,
+     "401": 1,
+     "413": 1
+    },
+    "latencias": {
+     "predecir": {
+      "max_ms": 123.7,
+      "n": 19,
+      "p50_ms": 8.2,
+      "p95_ms": 123.7
+     }
+    },
+    "solicitudes": {
+     "predecir": 19
+    }
+   }
+  }
+ ]
+}

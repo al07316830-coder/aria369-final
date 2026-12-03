@@ -1,0 +1,876 @@
+texto,intencion
+Hola,saludo
+"Hola, buenas tardes",saludo
+Buenos días,saludo
+Buenas noches,saludo
+Qué tal,saludo
+Hola ARIA,saludo
+"Hey, hola",saludo
+Saludos,saludo
+Buen día,saludo
+"Hola, ¿cómo estás?",saludo
+Buenas,saludo
+Holi,saludo
+"Hola, qué tal, buen día",saludo
+Muy buenos días,saludo
+"Hola, me comunico de parte de una empresa",saludo
+"Buenas tardes, ¿hay alguien?",saludo
+Hola equipo de Artroom,saludo
+Qué onda,saludo
+"Hola, buenas",saludo
+Buenos dias a todos,saludo
+"Hola, mucho gusto",saludo
+Saludos cordiales,saludo
+"Hola, ¿me pueden atender?",saludo
+"Buenas tardes, quisiera información",saludo
+Holaaa,saludo
+hola buenas tardes,saludo
+"Hola, un gusto saludarles",saludo
+"Buen día, equipo",saludo
+"Hola, ¿qué tal su día?",saludo
+"Hola, ¿están disponibles?",saludo
+"Hola, ¿qué tal?",saludo
+"Qué tal, buenas tardes",saludo
+"Hola, buen día ARIA",saludo
+Hola hola,saludo
+"Buenas tardes, saludos",saludo
+"Hola, ¿cómo va todo?",saludo
+"Hola, buenas noches",saludo
+Saludos desde Monterrey,saludo
+"Hola, les escribe Laura",saludo
+"Buen día, ¿cómo están?",saludo
+Holis,saludo
+"Hola, ¿qué tal todo?",saludo
+"Buenas, ¿cómo están?",saludo
+"Hola, ¿todo bien?",saludo
+Hello,saludo
+Adiós,despedida
+Hasta luego,despedida
+Nos vemos,despedida
+Bye,despedida
+"Es todo, gracias",despedida
+Eso es todo,despedida
+Hasta pronto,despedida
+Me despido,despedida
+Chao,despedida
+"Que tengas buen día, adiós",despedida
+Ya terminé,despedida
+Salir,despedida
+"Listo, es todo por hoy",despedida
+Hasta mañana,despedida
+"Gracias, hasta luego",despedida
+"Ok, me voy, bye",despedida
+Nos estamos viendo,despedida
+Por ahora es todo,despedida
+"Ya no necesito nada más, adiós",despedida
+Terminar conversación,despedida
+Hasta la próxima,despedida
+"Me retiro, gracias",despedida
+"Bueno, hasta luego",despedida
+"Cierro aquí, gracias",despedida
+Eso sería todo,despedida
+"Gracias, es todo, adiós",despedida
+Ya me voy,despedida
+Fin,despedida
+Bye bye,despedida
+"Luego te escribo, adiós",despedida
+Salir del chat,despedida
+Cerrar,despedida
+"Adiós, buen día",despedida
+Nos vemos pronto,despedida
+Me desconecto,despedida
+Hasta luego ARIA,despedida
+"Que estés bien, bye",despedida
+"Ya es todo, nos vemos",despedida
+Gracias y hasta luego,despedida
+Me tengo que ir,despedida
+Adiosito,despedida
+Hasta otra,despedida
+"Bye, gracias",despedida
+Terminamos,despedida
+"Salir, gracias",despedida
+Gracias,agradecimiento
+Muchas gracias,agradecimiento
+Mil gracias,agradecimiento
+Te agradezco,agradecimiento
+Muy amable,agradecimiento
+"Excelente, gracias",agradecimiento
+"Perfecto, gracias",agradecimiento
+Gracias por la información,agradecimiento
+"Qué amable, gracias",agradecimiento
+Se agradece,agradecimiento
+Muchas gracias por tu ayuda,agradecimiento
+"Gracias, muy útil",agradecimiento
+"Muy clara la información, gracias",agradecimiento
+Te lo agradezco mucho,agradecimiento
+Gracias por responder tan rápido,agradecimiento
+"Genial, gracias",agradecimiento
+"Súper, gracias",agradecimiento
+Ok gracias,agradecimiento
+Gracias por orientarme,agradecimiento
+Agradezco tu apoyo,agradecimiento
+Mil gracias por la info,agradecimiento
+"Gracias, me sirvió mucho",agradecimiento
+"Muy bien, gracias",agradecimiento
+Gracias por la atención,agradecimiento
+"Excelente servicio, gracias",agradecimiento
+grax,agradecimiento
+"Gracias, lo tomo en cuenta",agradecimiento
+"Perfecto, muy amable",agradecimiento
+Muchísimas gracias,agradecimiento
+Thanks,agradecimiento
+Gracias por tu tiempo,agradecimiento
+"Te pasaste, gracias",agradecimiento
+"Gracias, muy clara",agradecimiento
+"Mil gracias, ARIA",agradecimiento
+"Muchas gracias, muy amable",agradecimiento
+Gracias por la explicación,agradecimiento
+Agradecido,agradecimiento
+"Gracias, ya me quedó claro",agradecimiento
+"Qué buena atención, gracias",agradecimiento
+Gracias por la rapidez,agradecimiento
+"Gracias, súper útil",agradecimiento
+Les agradezco,agradecimiento
+Muchas gracias por todo,agradecimiento
+Gracias de verdad,agradecimiento
+¿Qué servicios ofrecen?,servicios_general
+¿A qué se dedican?,servicios_general
+¿Qué hacen?,servicios_general
+¿Qué tipo de agencia son?,servicios_general
+Quiero conocer sus servicios,servicios_general
+¿Cuál es su catálogo de servicios?,servicios_general
+¿En qué me pueden ayudar?,servicios_general
+¿Qué servicios tienen?,servicios_general
+Platícame qué hace Artroom 369,servicios_general
+¿Cuáles son sus especialidades?,servicios_general
+¿Qué ofrece su consultoría?,servicios_general
+Me interesa saber qué hacen,servicios_general
+¿Qué tipo de proyectos realizan?,servicios_general
+Dame la lista de servicios,servicios_general
+¿Qué áreas cubren?,servicios_general
+¿Qué soluciones ofrecen a empresas?,servicios_general
+¿Con qué servicios cuentan?,servicios_general
+Información de sus servicios por favor,servicios_general
+¿Qué hace su empresa?,servicios_general
+¿Me compartes su oferta de servicios?,servicios_general
+Quisiera saber en qué se especializan,servicios_general
+¿Qué tipo de trabajos hacen?,servicios_general
+¿Qué líneas de negocio manejan?,servicios_general
+¿Ofrecen servicios de comunicación?,servicios_general
+Necesito saber qué servicios dan,servicios_general
+¿Qué más ofrecen?,servicios_general
+Qué servicios ofresen,servicios_general
+¿Qué pueden hacer por mi marca?,servicios_general
+Cuéntame de Artroom,servicios_general
+¿Qué tipo de consultoría son?,servicios_general
+¿Qué servicios brindan?,servicios_general
+Quiero ver todo lo que hacen,servicios_general
+¿Qué tipo de servicios dan?,servicios_general
+Quiero saber todo lo que ofrecen,servicios_general
+¿Qué hace exactamente Artroom 369?,servicios_general
+¿Qué servicios manejan para empresas?,servicios_general
+¿Cuáles son sus líneas de servicio?,servicios_general
+¿Qué ofrecen además de diseño?,servicios_general
+¿Qué me pueden ofrecer?,servicios_general
+¿En qué son buenos?,servicios_general
+Menú de servicios,servicios_general
+¿Qué tipo de soluciones tienen?,servicios_general
+¿Qué cosas hacen?,servicios_general
+¿Qué servicios de comunicación tienen?,servicios_general
+Explícame qué hacen,servicios_general
+Necesito una campaña de comunicación interna,comunicacion_corporativa
+Queremos mejorar la comunicación con los empleados,comunicacion_corporativa
+Busco comunicación corporativa para mi empresa,comunicacion_corporativa
+Necesitamos comunicar un cambio organizacional,comunicacion_corporativa
+Quiero una campaña de cultura organizacional,comunicacion_corporativa
+Necesito señalética de seguridad para la planta,comunicacion_corporativa
+Hacen comunicación industrial?,comunicacion_corporativa
+Queremos reforzar los valores con los colaboradores,comunicacion_corporativa
+Necesito mensajes para el personal de planta,comunicacion_corporativa
+Buscamos una campaña de seguridad industrial,comunicacion_corporativa
+Requiero comunicación interna para oficinas y planta,comunicacion_corporativa
+Queremos lanzar una campaña de bienestar para empleados,comunicacion_corporativa
+Necesitamos un boletín interno,comunicacion_corporativa
+Comunicación para colaboradores de la fábrica,comunicacion_corporativa
+Quiero mejorar el clima laboral con una campaña,comunicacion_corporativa
+Ayuda con la comunicación interna de la empresa,comunicacion_corporativa
+Necesitamos comunicar la nueva política a los trabajadores,comunicacion_corporativa
+Campaña de excelencia operacional para planta,comunicacion_corporativa
+Buscamos difundir nuestro código de ética entre el personal,comunicacion_corporativa
+Hacen murales y pizarrones para comunicación interna,comunicacion_corporativa
+Necesito apoyo de comunicación para recursos humanos,comunicacion_corporativa
+Queremos una campaña de integración de equipos,comunicacion_corporativa
+Comunicación corporativa para un cambio de director,comunicacion_corporativa
+Necesitamos señalización industrial,comunicacion_corporativa
+Nos fusionamos y hay que comunicarlo al personal,comunicacion_corporativa
+Campaña interna de prevención de accidentes,comunicacion_corporativa
+Requiero una estrategia de comunicación organizacional,comunicacion_corporativa
+Comunicasion interna para mi empresa,comunicacion_corporativa
+Queremos que los empleados conozcan la nueva misión,comunicacion_corporativa
+Necesito comunicación para mis plantas industriales,comunicacion_corporativa
+Campaña para comunicar la nueva estrategia a los empleados,comunicacion_corporativa
+Necesito comunicación para el sindicato y operarios,comunicacion_corporativa
+Queremos un programa de reconocimiento interno,comunicacion_corporativa
+Comunicación de seguridad en planta,comunicacion_corporativa
+Necesitamos pantallas informativas para el comedor de la planta,comunicacion_corporativa
+Queremos una intranet con mensajes para colaboradores,comunicacion_corporativa
+Campaña de cultura de seguridad,comunicacion_corporativa
+"Comunicación interna para 2,000 empleados",comunicacion_corporativa
+Necesitamos comunicar los resultados del año al personal,comunicacion_corporativa
+Buscamos alinear a los gerentes con la estrategia,comunicacion_corporativa
+Hacen campañas de valores corporativos?,comunicacion_corporativa
+Comunicación para la planta de Querétaro,comunicacion_corporativa
+Necesito un plan de comunicación interna anual,comunicacion_corporativa
+Señalética industrial y de seguridad,comunicacion_corporativa
+Campaña de calidad para operarios,comunicacion_corporativa
+Quiero crear mi marca,branding
+Necesito un logotipo,branding
+Queremos renovar nuestra identidad,branding
+Hacen branding?,branding
+Necesito un rebranding,branding
+Busco diseño de logo,branding
+Queremos un nombre para nuestra empresa,branding
+Necesito un manual de marca,branding
+Me interesa el servicio de branding,branding
+Quiero actualizar mi logo,branding
+Vamos a lanzar una nueva marca,branding
+Necesitamos identidad corporativa,branding
+Cuánto cuesta un logo nuevo,branding
+Ayúdenme con el naming de un producto,branding
+"Mi marca se ve anticuada, quiero renovarla",branding
+Queremos crear la marca de una startup,branding
+Necesito un logotipo y papelería,branding
+Busco a alguien que haga mi identidad visual,branding
+Queremos reposicionar la marca,branding
+Me pueden diseñar un isotipo,branding
+Necesitamos una nueva imagen de marca,branding
+Quiero registrar y diseñar mi marca,branding
+Hacen logos para empresas?,branding
+Necesito un brandbook,branding
+Quiero que la gente reconozca mi marca,branding
+Queremos refrescar el logotipo,branding
+Busco creación de marca desde cero,branding
+Necesito branding para un restaurante,branding
+Quiero un logotipo profecional,branding
+Rediseño de logo por favor,branding
+Nuestra marca necesita una evolución,branding
+Necesito diseñar la marca de mi empresa,branding
+Queremos una marca para una línea nueva,branding
+Quiero un logo moderno,branding
+Nuestra identidad ya no nos representa,branding
+Busco agencia de branding,branding
+Crear marca para una fintech,branding
+Logo e identidad para una clínica,branding
+Queremos cambiar el nombre y el logo,branding
+Necesito tipografía y colores de marca,branding
+Diseño de identidad corporativa completa,branding
+Arquitectura de marca para nuestras submarcas,branding
+Quiero renovar la imagen de la empresa,branding
+Busco dirección creativa,estrategia_visual
+Necesito estrategia visual para mi marca,estrategia_visual
+Queremos que todas nuestras piezas sean coherentes,estrategia_visual
+Necesito un director creativo para la campaña,estrategia_visual
+Quiero lineamientos visuales para redes y medios,estrategia_visual
+Nuestras piezas no se ven consistentes,estrategia_visual
+Necesitamos un concepto creativo para el año,estrategia_visual
+Busco brand visual strategy,estrategia_visual
+Quiero unificar la estética de mi marca,estrategia_visual
+Necesito un concepto visual para una campaña,estrategia_visual
+Cada área hace sus diseños y no se parecen,estrategia_visual
+Queremos una dirección de arte para el lanzamiento,estrategia_visual
+Necesito guía de estilo visual,estrategia_visual
+Ayuda con la coherencia visual de la marca,estrategia_visual
+Busco a alguien que dirija lo creativo,estrategia_visual
+Necesito un concepto rector para la comunicación,estrategia_visual
+Queremos un look and feel para la marca,estrategia_visual
+Necesitamos definir la línea gráfica,estrategia_visual
+Dirección creativa para una campaña anual,estrategia_visual
+Quiero que mi marca hable el mismo idioma en todo,estrategia_visual
+Buscamos estrategia de imagen visual,estrategia_visual
+Necesito supervisión creativa de proveedores,estrategia_visual
+Queremos un moodboard y concepto para la marca,estrategia_visual
+Dirección de arte para sesión de fotos,estrategia_visual
+Diseño de sistema visual para la empresa,estrategia_visual
+Estrategia creativa para posicionar la marca,estrategia_visual
+Necesito direccion creativa urgente,estrategia_visual
+Que todas las piezas tengan la misma estética,estrategia_visual
+Queremos elevar el nivel visual de la marca,estrategia_visual
+Busco consultoría en estrategia visual,estrategia_visual
+Les mando referencia visual de lo que quiero lograr,estrategia_visual
+Necesitamos dirección creativa para todos los proveedores,estrategia_visual
+Queremos un concepto visual para todo el año,estrategia_visual
+Que las campañas se vean de la misma familia,estrategia_visual
+Necesito un director de arte,estrategia_visual
+"Estrategia visual para redes, impresos y eventos",estrategia_visual
+Definir el estilo fotográfico de la marca,estrategia_visual
+Guía visual para agencias externas,estrategia_visual
+Necesitamos dirección creativa para el rebranding,estrategia_visual
+Coherencia gráfica entre países,estrategia_visual
+Concepto creativo para la campaña institucional,estrategia_visual
+Busco creatividad estratégica,estrategia_visual
+Unificar la imagen de todas las sucursales,estrategia_visual
+Queremos un territorio visual propio,estrategia_visual
+Necesito un video institucional,contenido_audiovisual
+Queremos contenido para redes sociales,contenido_audiovisual
+Hacen fotografía de producto?,contenido_audiovisual
+Busco producción audiovisual,contenido_audiovisual
+Necesito cápsulas de video para LinkedIn,contenido_audiovisual
+Quiero un reel para Instagram,contenido_audiovisual
+Necesitamos fotos corporativas del equipo,contenido_audiovisual
+Producción de video para un lanzamiento,contenido_audiovisual
+Necesito contenido mensual para redes,contenido_audiovisual
+Queremos grabar un testimonial de clientes,contenido_audiovisual
+Video para el informe anual,contenido_audiovisual
+Sesión de fotos para la empresa,contenido_audiovisual
+Necesitamos animación para presentar el producto,contenido_audiovisual
+Queremos un video corporativo,contenido_audiovisual
+Hacen edición de video?,contenido_audiovisual
+Contenido para TikTok de la marca,contenido_audiovisual
+Necesito fotografía para el sitio web,contenido_audiovisual
+Producción de un spot,contenido_audiovisual
+Queremos un documental corto de la empresa,contenido_audiovisual
+Video aniversario de la compañía,contenido_audiovisual
+Grabación de un evento en video,contenido_audiovisual
+Necesito un video de seguridad para planta,contenido_audiovisual
+Queremos fotos de nuestras instalaciones,contenido_audiovisual
+Necesito producción de contenido digital,contenido_audiovisual
+Busco un fotógrafo profesional,contenido_audiovisual
+Necesito un video explicativo,contenido_audiovisual
+Quiero videos para capacitación,contenido_audiovisual
+Ofresen fotografia?,contenido_audiovisual
+Do you offer video production?,contenido_audiovisual
+Contenido audiovisual para campaña,contenido_audiovisual
+Necesitamos un video de 1 minuto para redes,contenido_audiovisual
+Video de bienvenida para nuevos empleados,contenido_audiovisual
+Fotografía de retratos para directivos,contenido_audiovisual
+Contenido para YouTube de la empresa,contenido_audiovisual
+Podcast corporativo,contenido_audiovisual
+Necesito videos cortos para redes,contenido_audiovisual
+Video drone de la planta,contenido_audiovisual
+Fotos de producto para catálogo digital,contenido_audiovisual
+Motion graphics para presentación,contenido_audiovisual
+Queremos una serie de videos para LinkedIn,contenido_audiovisual
+Grabar entrevistas con clientes,contenido_audiovisual
+Necesito un video para el evento de fin de año,contenido_audiovisual
+Cobertura fotográfica,contenido_audiovisual
+Producción de contenido para campaña digital,contenido_audiovisual
+Estamos organizando un evento corporativo,eventos
+Necesito producción para un evento,eventos
+Queremos celebrar el aniversario de la empresa,eventos
+Organizan convenciones?,eventos
+Necesito un lanzamiento de producto,eventos
+Buscamos montaje para un foro,eventos
+Queremos una fiesta de fin de año corporativa,eventos
+Hacen congresos?,eventos
+Necesitamos diseño de escenario para un evento,eventos
+Evento para 300 personas,eventos
+Queremos una gala de premiación,eventos
+Organización de convención de ventas,eventos
+Necesito escenografía para el evento anual,eventos
+Planeamos un kick off con el equipo,eventos
+Producción de evento híbrido,eventos
+Necesitamos un evento para clientes,eventos
+Cena de gala para la empresa,eventos
+Lanzamiento de marca con evento,eventos
+Buscamos concepto para una expo,eventos
+Queremos un evento de integración,eventos
+Necesitamos montaje de stand para una feria,eventos
+Evento corporativo en diciembre,eventos
+Foro de liderazgo para directivos,eventos
+Necesito ayuda con un congreso anual,eventos
+Producción de un evento de 25 años,eventos
+Queremos inaugurar nuestra nueva planta con un evento,eventos
+Evento virtual para colaboradores,eventos
+Hacen eventos?,eventos
+Necesito un evento urgente,eventos
+Organizamos un summit y necesitamos producción,eventos
+Necesitamos un evento de lanzamiento para prensa interna,eventos
+Convención anual de distribuidores,eventos
+Organización de un town hall,eventos
+Evento de fin de año para 500 personas,eventos
+Necesito producción para una conferencia,eventos
+Inauguración de oficinas,eventos
+Queremos un evento para celebrar 50 años,eventos
+Montaje de escenario y pantallas,eventos
+Producción técnica para un foro,eventos
+Experiencia para invitados VIP,eventos
+Evento de premiación a proveedores,eventos
+Activamos un congreso médico y necesitamos producción,eventos
+Necesito displays para punto de venta,impresos_pop
+Hacen material POP?,impresos_pop
+Queremos exhibidores para tiendas,impresos_pop
+Necesito impresión de folletos,impresos_pop
+Buscamos diseño de empaque,impresos_pop
+Necesito catálogos impresos,impresos_pop
+Material de punto de venta para supermercados,impresos_pop
+Queremos lonas para la fachada,impresos_pop
+Necesito un informe anual impreso,impresos_pop
+Diseño de etiquetas para producto,impresos_pop
+Imprimen revistas corporativas?,impresos_pop
+Necesito un stand de cartón para tienda,impresos_pop
+Queremos material para anaqueles,impresos_pop
+Diseño editorial de un libro,impresos_pop
+Necesito impresos para una campaña,impresos_pop
+Packaging para un producto nuevo,impresos_pop
+Exhibidores de piso para farmacias,impresos_pop
+Material POP para lanzamiento,impresos_pop
+Cotización de displays,impresos_pop
+Necesito trípticos,impresos_pop
+Impresión de carteles,impresos_pop
+Señalización para punto de venta,impresos_pop
+Queremos rediseñar la caja del producto,impresos_pop
+Diseño de menú impreso,impresos_pop
+Volantes y folletos para la marca,impresos_pop
+Necesito un banner roll up,impresos_pop
+Hacen impresión en gran formato?,impresos_pop
+Material para tiendas departamentales,impresos_pop
+Displays de mostrador,impresos_pop
+Necesitamos dummies y exhibidores,impresos_pop
+Exhibidores para autoservicio,impresos_pop
+Necesito tarjetas de presentación,impresos_pop
+Impresión de papelería corporativa,impresos_pop
+Diseño de cajas para regalo corporativo,impresos_pop
+Necesitamos cenefas y stoppers,impresos_pop
+Diseño de catálogo de productos,impresos_pop
+Impresión de calendarios,impresos_pop
+Material para punto de venta en farmacias,impresos_pop
+Display de cartón para anaquel,impresos_pop
+Necesito vinilos para aparador,impresos_pop
+Impresión de reporte de sustentabilidad,impresos_pop
+¿Cómo trabajan?,proceso_brief
+¿Cuál es su proceso?,proceso_brief
+¿Qué necesito para empezar?,proceso_brief
+¿Cómo inicio un proyecto con ustedes?,proceso_brief
+¿Qué pasos siguen?,proceso_brief
+¿Qué información debo enviar?,proceso_brief
+¿Qué es un brief?,proceso_brief
+¿Cómo funciona?,proceso_brief
+¿Cuál es su metodología?,proceso_brief
+¿Cómo arrancamos?,proceso_brief
+¿Qué datos les mando?,proceso_brief
+Explícame el proceso,proceso_brief
+¿Cómo es trabajar con ustedes?,proceso_brief
+¿Cuántas revisiones incluyen?,proceso_brief
+¿Qué sigue después del brief?,proceso_brief
+"Quiero empezar, ¿qué hago?",proceso_brief
+¿Necesito llenar algún formato?,proceso_brief
+¿Cómo es su forma de trabajo?,proceso_brief
+¿Qué requieren de mi parte?,proceso_brief
+¿Cuáles son las etapas del proyecto?,proceso_brief
+¿Cómo le hacemos para iniciar?,proceso_brief
+Pasos para contratar,proceso_brief
+¿Qué tengo que preparar?,proceso_brief
+¿Cómo trabajan con clientes nuevos?,proceso_brief
+Proceso de trabajo,proceso_brief
+Como empiezo,proceso_brief
+¿Cómo se entrega el proyecto final?,proceso_brief
+¿Qué incluye la propuesta?,proceso_brief
+¿Me explicas cómo funciona su servicio?,proceso_brief
+¿Cuál es el primer paso?,proceso_brief
+¿Qué datos necesitan para el brief?,proceso_brief
+¿Cómo es el proceso de trabajo?,proceso_brief
+¿Cómo se maneja un proyecto con ustedes?,proceso_brief
+¿Qué pasa después de que acepto la propuesta?,proceso_brief
+¿Tienen un formato de brief?,proceso_brief
+¿Cómo son las revisiones?,proceso_brief
+¿Cómo le hago para arrancar?,proceso_brief
+Explícame paso a paso,proceso_brief
+¿Qué tengo que mandarles?,proceso_brief
+¿Cómo es la entrega final?,proceso_brief
+¿Qué me piden para iniciar?,proceso_brief
+¿Cómo trabajan un proyecto de principio a fin?,proceso_brief
+¿Cuál es la metodología de Artroom?,proceso_brief
+¿Cuánto cuesta?,cotizacion
+¿Cuál es el precio?,cotizacion
+Quiero una cotización,cotizacion
+¿Cuánto cobran?,cotizacion
+¿Tienen tarifas?,cotizacion
+Necesito un presupuesto,cotizacion
+¿Cuánto cuesta un logo?,cotizacion
+¿Precio de un video institucional?,cotizacion
+Me pueden cotizar,cotizacion
+¿Qué costo tiene un evento?,cotizacion
+¿Manejan paquetes?,cotizacion
+¿Cuánto me sale?,cotizacion
+Quiero saber costos,cotizacion
+Mándame precios,cotizacion
+¿Cuál es su lista de precios?,cotizacion
+Necesito cotizar un proyecto,cotizacion
+¿Cuánto cuesta el branding?,cotizacion
+¿Qué inversión requiere?,cotizacion
+Rango de precios por favor,cotizacion
+Quiero una cotisacion,cotizacion
+¿Cuánto cobran por hora?,cotizacion
+¿Es caro?,cotizacion
+¿Tienen precios para pymes?,cotizacion
+Cotización de una campaña interna,cotizacion
+¿Cuánto cuesta todo?,cotizacion
+¿Precio aproximado?,cotizacion
+Presupuesto para material POP,cotizacion
+¿Cuánto cuesta un exhibidor?,cotizacion
+¿Cuál es el costo mínimo?,cotizacion
+¿Qué presupuesto necesito?,cotizacion
+¿Cuánto me costaría?,cotizacion
+¿Qué precio tiene?,cotizacion
+Mándame una cotización,cotizacion
+¿Cuánto cuesta un video?,cotizacion
+¿Cuál sería la inversión?,cotizacion
+Necesito el costo,cotizacion
+¿Cuánto cobran por un evento?,cotizacion
+Pásame precios,cotizacion
+¿Tienen costos accesibles?,cotizacion
+¿En cuánto sale un rebranding?,cotizacion
+Cotizar material impreso,cotizacion
+¿Cuánto cuestan los displays?,cotizacion
+Presupuesto aproximado por favor,cotizacion
+¿Cuánto vale?,cotizacion
+¿Cuánto tardan?,tiempos
+¿Cuánto tiempo toma?,tiempos
+¿En cuánto tiempo entregan?,tiempos
+Es urgente,tiempos
+¿Para cuándo estaría?,tiempos
+¿Cuál es el plazo de entrega?,tiempos
+Lo necesito para la próxima semana,tiempos
+¿Qué tan rápido trabajan?,tiempos
+¿Cuánto tarda un logo?,tiempos
+¿En cuánto tiempo hacen un video?,tiempos
+¿Llegamos para diciembre?,tiempos
+¿Cuánto dura el proceso?,tiempos
+Tengo poco tiempo,tiempos
+¿Pueden entregar en 10 días?,tiempos
+¿Cuál es el tiempo de producción?,tiempos
+¿Cuándo empezarían?,tiempos
+¿Tiempo estimado?,tiempos
+¿Y eso cuánto tarda?,tiempos
+Necesito que esté listo pronto,tiempos
+¿Cuántas semanas son?,tiempos
+Fecha de entrega,tiempos
+¿Cuánto tiempo necesitan para un evento?,tiempos
+¿Hacen proyectos express?,tiempos
+¿Qué tan pronto pueden arrancar?,tiempos
+¿Tardan mucho?,tiempos
+Cuanto tiempo tardan en total,tiempos
+¿Cuánto se demoran?,tiempos
+¿Lo tendrían para el lanzamiento del mes que entra?,tiempos
+Lo ocupo para ayer,tiempos
+¿Plazos?,tiempos
+¿Cuántos días tardan?,tiempos
+¿En qué fecha lo tendrían?,tiempos
+¿Cuánto tiempo lleva un rebranding?,tiempos
+Lo necesito en dos semanas,tiempos
+¿Qué tiempos manejan?,tiempos
+¿Cuánto tarda la propuesta?,tiempos
+¿En cuánto tiempo responden?,tiempos
+¿Alcanzan a entregar este mes?,tiempos
+Tenemos fecha límite en marzo,tiempos
+¿Cuánto tiempo toma un evento grande?,tiempos
+¿Qué tan rápido entregan un video?,tiempos
+¿Cuál es el tiempo mínimo?,tiempos
+Urgente para el lunes,tiempos
+¿Cuánto dura todo el proyecto?,tiempos
+¿Con quién han trabajado?,experiencia_clientes
+¿Qué clientes tienen?,experiencia_clientes
+¿Tienen portafolio?,experiencia_clientes
+¿Cuánta experiencia tienen?,experiencia_clientes
+¿Desde cuándo existen?,experiencia_clientes
+¿Me muestras casos de éxito?,experiencia_clientes
+¿Han trabajado con empresas grandes?,experiencia_clientes
+Quiero ver su trabajo,experiencia_clientes
+¿Tienen referencias?,experiencia_clientes
+¿Qué premios han ganado?,experiencia_clientes
+¿Qué marcas atienden?,experiencia_clientes
+¿Han hecho proyectos industriales?,experiencia_clientes
+¿Tienen experiencia en mi sector?,experiencia_clientes
+Muéstrame proyectos anteriores,experiencia_clientes
+¿Por qué elegirlos?,experiencia_clientes
+¿Cuál es su trayectoria?,experiencia_clientes
+¿Tienen clientes internacionales?,experiencia_clientes
+¿Qué empresas confían en ustedes?,experiencia_clientes
+¿Me pasas su portafolio?,experiencia_clientes
+¿Cuántos años llevan?,experiencia_clientes
+Casos de estudio por favor,experiencia_clientes
+¿Han trabajado con tecnológicas?,experiencia_clientes
+¿Son una agencia con experiencia?,experiencia_clientes
+¿Qué los distingue?,experiencia_clientes
+¿Quiénes son sus clientes?,experiencia_clientes
+Ejemplos de su trabajo,experiencia_clientes
+¿Han hecho branding para fintech?,experiencia_clientes
+Referencias de clientes,experiencia_clientes
+¿Tienen reconocimientos?,experiencia_clientes
+¿Qué han hecho para otras marcas?,experiencia_clientes
+¿Han trabajado con Uber?,experiencia_clientes
+¿Qué proyectos han hecho?,experiencia_clientes
+¿Tienen experiencia con empresas industriales?,experiencia_clientes
+¿Me compartes casos?,experiencia_clientes
+¿Qué marcas grandes han atendido?,experiencia_clientes
+¿Tienen premios?,experiencia_clientes
+¿Desde qué año trabajan?,experiencia_clientes
+¿Hay casos parecidos al mío?,experiencia_clientes
+Quiero conocer su experiencia,experiencia_clientes
+¿Han trabajado con marcas globales?,experiencia_clientes
+¿Qué tan grande es su cartera?,experiencia_clientes
+¿Tienen ejemplos de eventos?,experiencia_clientes
+¿Por qué debería contratarlos?,experiencia_clientes
+¿Qué tan reconocidos son?,experiencia_clientes
+Quiero agendar una llamada,contacto_agenda
+Quiero hablar con alguien,contacto_agenda
+¿Me pueden llamar?,contacto_agenda
+Necesito una cita,contacto_agenda
+Quiero una reunión con un asesor,contacto_agenda
+Pásame con un humano,contacto_agenda
+¿Cuál es su teléfono?,contacto_agenda
+¿Tienen WhatsApp?,contacto_agenda
+¿Cuál es su correo?,contacto_agenda
+Agendemos,contacto_agenda
+Quiero contactar a un consultor,contacto_agenda
+¿Me comunican con ventas?,contacto_agenda
+Prefiero hablar por teléfono,contacto_agenda
+¿Podemos tener una videollamada?,contacto_agenda
+Quiero que me contacten,contacto_agenda
+Agendar reunión,contacto_agenda
+Necesito hablar con la directora,contacto_agenda
+¿Dónde están ubicados para visitarlos?,contacto_agenda
+Me gustaría una junta,contacto_agenda
+Llámenme por favor,contacto_agenda
+Quiero una asesoría,contacto_agenda
+Comuníquenme con una persona,contacto_agenda
+¿A qué hora los puedo llamar?,contacto_agenda
+Dame un contacto directo,contacto_agenda
+Quiero platicar mi proyecto con alguien,contacto_agenda
+¿Puedo agendar una presentación?,contacto_agenda
+"Sí, agendemos",contacto_agenda
+"Sí, quiero la llamada",contacto_agenda
+"Ok, que me llamen",contacto_agenda
+Reservar una cita,contacto_agenda
+Quiero hablar con un ejecutivo,contacto_agenda
+¿Me pasan un número?,contacto_agenda
+Quiero una llamada esta semana,contacto_agenda
+¿Puedo hablar con la dueña?,contacto_agenda
+Agéndame una cita,contacto_agenda
+Quiero una reunión presencial,contacto_agenda
+¿Me contactan por correo?,contacto_agenda
+Necesito hablar con un asesor hoy,contacto_agenda
+¿Tienen horario de atención?,contacto_agenda
+Pónganme en contacto con su equipo,contacto_agenda
+Quiero una sesión para explicar mi proyecto,contacto_agenda
+¿Nos podemos ver en sus oficinas?,contacto_agenda
+Mándenme un mensaje,contacto_agenda
+Quiero agendar una videollamada,contacto_agenda
+¿Hacen relaciones públicas?,servicio_no_ofrecido
+¿Hacen activaciones BTL?,servicio_no_ofrecido
+Necesito un boletín de prensa,servicio_no_ofrecido
+Quiero aparecer en medios,servicio_no_ofrecido
+¿Manejan influencers?,servicio_no_ofrecido
+Busco volanteo en calle,servicio_no_ofrecido
+¿Hacen sampling en tiendas?,servicio_no_ofrecido
+Necesito una agencia de RP,servicio_no_ofrecido
+Quiero gestión de prensa,servicio_no_ofrecido
+¿Organizan ruedas de prensa?,servicio_no_ofrecido
+Necesito edecanes para una activación,servicio_no_ofrecido
+Busco una agencia BTL,servicio_no_ofrecido
+Quiero una activación en plaza comercial,servicio_no_ofrecido
+¿Hacen media training?,servicio_no_ofrecido
+Necesito monitoreo de medios,servicio_no_ofrecido
+¿Hacen manejo de crisis en medios?,servicio_no_ofrecido
+Quiero que publiquen una nota sobre mi empresa,servicio_no_ofrecido
+Campaña con influencers,servicio_no_ofrecido
+¿Hacen relaciones con periodistas?,servicio_no_ofrecido
+Necesito degustaciones en supermercado,servicio_no_ofrecido
+¿Tienen promotores?,servicio_no_ofrecido
+Activación de marca en la calle,servicio_no_ofrecido
+RP para lanzamiento,servicio_no_ofrecido
+Quiero una estrategia de relaciones publicas,servicio_no_ofrecido
+¿Hacen publicidad en radio?,servicio_no_ofrecido
+¿Pautan en televisión?,servicio_no_ofrecido
+¿Compran espacios en medios?,servicio_no_ofrecido
+Necesito un vocero en medios,servicio_no_ofrecido
+¿Hacen comunicados de prensa?,servicio_no_ofrecido
+Buscamos agencia de medios,servicio_no_ofrecido
+¿Hacen publicidad en espectaculares?,servicio_no_ofrecido
+Necesito una agencia de relaciones públicas,servicio_no_ofrecido
+¿Me consiguen entrevistas en radio?,servicio_no_ofrecido
+¿Hacen marketing de guerrilla?,servicio_no_ofrecido
+Quiero edecanes y promotoras,servicio_no_ofrecido
+¿Hacen BTL en tiendas?,servicio_no_ofrecido
+Necesito un publirrelacionista,servicio_no_ofrecido
+¿Hacen campañas con celebridades?,servicio_no_ofrecido
+Gestión de crisis con medios,servicio_no_ofrecido
+Quiero una activación con muestras gratis,servicio_no_ofrecido
+¿Manejan la relación con la prensa?,servicio_no_ofrecido
+Necesito que me saquen en el periódico,servicio_no_ofrecido
+¿Hacen street marketing?,servicio_no_ofrecido
+Campaña de RP para el CEO,servicio_no_ofrecido
+¿Contratan influencers por mí?,servicio_no_ofrecido
+Necesito diseño de interiores,interiorismo_atenea
+Queremos remodelar nuestras oficinas,interiorismo_atenea
+Hacen diseño de oficinas?,interiorismo_atenea
+Necesito un layout para la oficina,interiorismo_atenea
+Queremos reacomodar los espacios de trabajo,interiorismo_atenea
+Busco mobiliario para oficina,interiorismo_atenea
+Diseño de interiores corporativo,interiorismo_atenea
+Necesitamos rediseñar la recepción,interiorismo_atenea
+Queremos más lugares en la oficina sin comprar muebles,interiorismo_atenea
+Remodelación de sala de juntas,interiorismo_atenea
+Interiorismo para planta industrial,interiorismo_atenea
+Diseño de espacios de trabajo,interiorismo_atenea
+Necesito decorar las oficinas,interiorismo_atenea
+Queremos un comedor para empleados,interiorismo_atenea
+Distribución de espacios en piso corporativo,interiorismo_atenea
+Busco arquitecto de interiores,interiorismo_atenea
+Adecuación de oficinas nuevas,interiorismo_atenea
+Necesitamos rediseñar el showroom,interiorismo_atenea
+Queremos espacios colaborativos,interiorismo_atenea
+Iluminación y acabados para oficina,interiorismo_atenea
+Necesito plano de distribución,interiorismo_atenea
+Mudanza de oficinas y diseño,interiorismo_atenea
+Diseño de interiores para lobby,interiorismo_atenea
+Queremos ambientar la oficina con la marca,interiorismo_atenea
+Remodelación de espacios corporativos,interiorismo_atenea
+Rediseño del área de trabajo,interiorismo_atenea
+Hacen interiorismo?,interiorismo_atenea
+Necesito diseño de interiores para una sucursal,interiorismo_atenea
+Queremos optimizar el espacio de oficina,interiorismo_atenea
+Diseño de oficinas industriales,interiorismo_atenea
+Necesitamos rediseñar la oficina,interiorismo_atenea
+Diseño de interiores para un corporativo,interiorismo_atenea
+Queremos cambiar la distribución de escritorios,interiorismo_atenea
+"Nuevas oficinas, necesitamos diseño",interiorismo_atenea
+Diseño de recepción con la marca,interiorismo_atenea
+Remodelar el comedor de la planta,interiorismo_atenea
+Necesito mobiliario y layout,interiorismo_atenea
+Diseño de un espacio de coworking,interiorismo_atenea
+Queremos salas de juntas nuevas,interiorismo_atenea
+Proyecto de interiorismo para el piso 12,interiorismo_atenea
+Adecuar la oficina para trabajo híbrido,interiorismo_atenea
+Necesitamos rediseñar la planta de oficinas,interiorismo_atenea
+Ambientación de espacios con identidad de marca,interiorismo_atenea
+Diseño del área de capacitación,interiorismo_atenea
+Interiores para un centro de distribución,interiorismo_atenea
+Sí,afirmacion
+Claro,afirmacion
+Ok,afirmacion
+Va,afirmacion
+Adelante,afirmacion
+Dale,afirmacion
+Sale,afirmacion
+"Sí, por favor",afirmacion
+Me interesa,afirmacion
+De acuerdo,afirmacion
+Perfecto,afirmacion
+Está bien,afirmacion
+Correcto,afirmacion
+Sí claro,afirmacion
+Afirmativo,afirmacion
+Por supuesto,afirmacion
+Va que va,afirmacion
+Simón,afirmacion
+Okey,afirmacion
+"Sí, me interesa",afirmacion
+Órale,afirmacion
+Bueno,afirmacion
+Me parece bien,afirmacion
+Ándale,afirmacion
+"Sí, continúa",afirmacion
+Sip,afirmacion
+"Ok, adelante",afirmacion
+"Sí, eso",afirmacion
+Exacto,afirmacion
+Así es,afirmacion
+"Sí, va",afirmacion
+Claro que sí,afirmacion
+"Ok, perfecto",afirmacion
+"Sí, adelante",afirmacion
+"Va, me parece",afirmacion
+Está perfecto,afirmacion
+"Sí, gracias",afirmacion
+"Claro, por favor",afirmacion
+"Sí, quiero",afirmacion
+"Ok, sí",afirmacion
+"De acuerdo, adelante",afirmacion
+Seguro,afirmacion
+"Sí, sí",afirmacion
+Te mando una foto de mi logo,compartir_imagen
+Les comparto una imagen,compartir_imagen
+Quiero que veas esta foto,compartir_imagen
+Adjunto una imagen de referencia,compartir_imagen
+Te paso una foto de mi tienda,compartir_imagen
+¿Puedo enviarte una imagen?,compartir_imagen
+Mira esta foto de nuestras oficinas,compartir_imagen
+Te envío una foto del evento del año pasado,compartir_imagen
+Analiza esta imagen,compartir_imagen
+Subo una foto de mi punto de venta,compartir_imagen
+¿Qué opinas de esta imagen?,compartir_imagen
+Te comparto el logotipo actual,compartir_imagen
+Aquí va una foto del espacio,compartir_imagen
+Revisa esta imagen por favor,compartir_imagen
+Adjunto foto del auditorio,compartir_imagen
+¿Te puedo mandar fotos?,compartir_imagen
+Quiero subir una imagen,compartir_imagen
+"Esta es nuestra marca, te mando la imagen",compartir_imagen
+Te envío fotos de la sala de juntas,compartir_imagen
+Les mando referencia visual,compartir_imagen
+Mira mi logo,compartir_imagen
+Cargo una imagen del local,compartir_imagen
+¿Qué ves en esta foto?,compartir_imagen
+Mando imagen de la tienda,compartir_imagen
+Foto adjunta,compartir_imagen
+Adjunto archivo de imagen,compartir_imagen
+Te comparto cómo se ve hoy nuestra oficina,compartir_imagen
+Aquí está la foto del escenario,compartir_imagen
+Quiero que identifiques esta imagen,compartir_imagen
+Envío imagen para cotizar,compartir_imagen
+Les envío una fotografía,compartir_imagen
+Te mando la imagen de mi local,compartir_imagen
+Te comparto una foto,compartir_imagen
+Adjunto imagen,compartir_imagen
+Mira la foto que te envío,compartir_imagen
+Envío foto de mi empaque,compartir_imagen
+Te mando foto de la oficina actual,compartir_imagen
+Aquí va la imagen,compartir_imagen
+Te paso imagen del evento,compartir_imagen
+¿Reconoces esta imagen?,compartir_imagen
+Te mando una captura,compartir_imagen
+Subí una foto,compartir_imagen
+Comparto imagen de nuestro auditorio,compartir_imagen
+Clasifica esta foto,compartir_imagen
+Te mando una imagen de referencia,compartir_imagen
+¿A qué hora amanece?,fuera_de_dominio
+¿Cómo quedó el fútbol?,fuera_de_dominio
+Recomiéndame una película,fuera_de_dominio
+¿Cuánto cuesta una consola de videojuegos?,fuera_de_dominio
+Necesito un abogado,fuera_de_dominio
+¿Venden ropa?,fuera_de_dominio
+¿Me prestas dinero?,fuera_de_dominio
+¿Cuál es la receta del mole?,fuera_de_dominio
+Quiero reservar un vuelo,fuera_de_dominio
+¿Qué día es hoy?,fuera_de_dominio
+Se trabó mi impresora,fuera_de_dominio
+Busco un dentista,fuera_de_dominio
+Cuéntame un chiste,fuera_de_dominio
+¿Hacen mudanzas?,fuera_de_dominio
+¿Venden autos usados?,fuera_de_dominio
+¿Dónde venden boletos para el concierto?,fuera_de_dominio
+Resuelve esta ecuación,fuera_de_dominio
+¿Tienen vacantes de mesero?,fuera_de_dominio
+¿Venden comida?,fuera_de_dominio
+¿Cómo invierto en la bolsa?,fuera_de_dominio
+¿Dónde compro focos?,fuera_de_dominio
+¿Me ayudas con mi declaración de impuestos?,fuera_de_dominio
+¿Cuántos años tienes?,fuera_de_dominio
+Quiero aprender inglés,fuera_de_dominio
+¿Me recomiendas un hotel en Cancún?,fuera_de_dominio
+Se me descompuso la lavadora,fuera_de_dominio
+¿Venden medicamentos?,fuera_de_dominio
+¿Cómo está el tráfico?,fuera_de_dominio
+Busco casa en venta,fuera_de_dominio
+¿Quién es el presidente?,fuera_de_dominio
+¿Hacen trámites de visa?,fuera_de_dominio
+Quiero un préstamo,fuera_de_dominio
+¿Tienen servicio de limpieza?,fuera_de_dominio
+¿Qué serie me recomiendas?,fuera_de_dominio
+Escríbeme un poema,fuera_de_dominio
+¿Me ayudas a programar en Python?,fuera_de_dominio
+¿Dan clases de guitarra?,fuera_de_dominio
+¿Qué vacuna me pongo?,fuera_de_dominio
+¿Reparan autos?,fuera_de_dominio
+¿Qué hay de cenar?,fuera_de_dominio

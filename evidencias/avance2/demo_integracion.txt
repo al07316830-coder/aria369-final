@@ -1,0 +1,75 @@
+================================================================================
+Conversación A · Logotipo → Branding
+================================================================================
+Usuario : Hola, buenas tardes
+          [texto → intención: saludo (SVM, conf. 0.883)]
+ARIA    : Hola, soy ARIA, la asistente virtual de Artroom 369. Te oriento sobre nuestros servicios, el proceso de trabajo y cómo iniciar un proyecto. ¿Qué necesita tu marca?
+
+Usuario : Te mando una foto de mi logo
+          [texto → intención: compartir_imagen (SVM, conf. 0.863)]
+ARIA    : Claro, adjunta la imagen y te digo qué identifico y cómo podemos ayudarte.
+
+Usuario : Este es el logo actual
+          [imagen adjunta: logo_0114.jpg]
+          [texto → intención: branding (reglas, conf. 0.367) | imagen → clase: logotipo (conf. 0.957)]
+ARIA    : En la imagen identifico un logotipo (confianza 96%). Eso corresponde a Branding. ¿Buscas renovarlo, crear una marca nueva o construir un manual de marca a partir de él?
+
+Usuario : Sí, agendemos
+          [texto → intención: contacto_agenda (SVM, conf. 0.472)]
+ARIA    : Con gusto te conecto con el equipo. Escríbeme tu nombre, empresa y correo electrónico, y un consultor de Artroom 369 te contactará para agendar.
+
+================================================================================
+Conversación B · Punto de venta → Print & POP
+================================================================================
+Usuario : Les comparto una imagen de nuestra tienda
+          [imagen adjunta: jewelleryshop_0118.jpg]
+          [texto → intención: compartir_imagen (SVM, conf. 0.848) | imagen → clase: punto_de_venta (conf. 0.988)]
+ARIA    : En la imagen identifico un punto de venta (confianza 99%). Eso corresponde a Print & POP. ¿Necesitas displays, exhibidores, señalización o empaque para ese espacio?
+
+Usuario : ¿Cuánto tardan?
+          [texto → intención: tiempos (SVM, conf. 0.889)]
+ARIA    : Los tiempos dependen del alcance y de las rondas de revisión. Tras el brief entregamos un cronograma con fechas comprometidas. Si tu proyecto es urgente, indícalo en el brief para priorizarlo.
+
+================================================================================
+Conversación C · Auditorio → Events
+================================================================================
+Usuario : Aquí está la foto del lugar del evento
+          [imagen adjunta: concert_hall_0055.jpg]
+          [texto → intención: compartir_imagen (SVM, conf. 0.762) | imagen → clase: espacio_evento (conf. 1.0)]
+ARIA    : En la imagen identifico un espacio para eventos (auditorio, sala o escenario) (confianza 100%). Eso corresponde a Events. ¿Qué tipo de evento planeas, para qué fecha y cuántos asistentes?
+
+Usuario : ¿Cuánto cuesta?
+          [texto → intención: cotizacion (SVM, conf. 0.849)]
+ARIA    : Cada cotización se construye a la medida del alcance, por eso no manejamos precios de lista. Con un brief breve preparamos una propuesta con cronograma y costo. ¿Quieres que agendemos una llamada para levantarlo?
+
+Usuario : Sí, por favor
+          [texto → intención: contacto_agenda (SVM+contexto, conf. 0.727)]
+ARIA    : Con gusto te conecto con el equipo. Escríbeme tu nombre, empresa y correo electrónico, y un consultor de Artroom 369 te contactará para agendar.
+
+================================================================================
+Conversación D · Oficina → Atenea 369
+================================================================================
+Usuario : Mira esta foto de nuestras oficinas
+          [imagen adjunta: office_0162.jpg]
+          [texto → intención: compartir_imagen (SVM, conf. 0.858) | imagen → clase: oficina (conf. 0.986)]
+ARIA    : En la imagen identifico un espacio de oficina (confianza 99%). Eso corresponde a Atenea 369 (diseño de interiores corporativos). El diseño de espacios lo atiende nuestra marca hermana Atenea 369. ¿Quieres que canalice tu solicitud con su equipo?
+
+Usuario : enrique.ruiz@uber.com
+          [texto → intención: registro_datos (regex, conf. -)]
+ARIA    : Registré tu correo (enrique.ruiz@uber.com). Un consultor de Artroom 369 te escribirá.
+
+================================================================================
+Conversación E · Solo texto (paráfrasis que fallaba en el Avance 1)
+================================================================================
+Usuario : Quiero que la gente reconozca mi empresa
+          [texto → intención: branding (SVM, conf. 0.649)]
+ARIA    : Branding: creación y renovación de marcas: estrategia, naming, identidad visual y manual de marca. ¿Es una marca nueva o la renovación de una existente?
+
+Usuario : No me gustó mi logo actual, ¿pueden renovarlo?
+          [texto → intención: branding (SVM, conf. 0.707)]
+ARIA    : Branding: creación y renovación de marcas: estrategia, naming, identidad visual y manual de marca. ¿Es una marca nueva o la renovación de una existente?
+
+Usuario : ¿Venden computadoras?
+          [texto → intención: fuera_de_dominio (SVM, conf. 0.814)]
+ARIA    : Esa consulta queda fuera de lo que atiende Artroom 369. Puedo orientarte sobre servicios, proceso de trabajo, cotizaciones, tiempos, experiencia o contacto con un consultor.
+

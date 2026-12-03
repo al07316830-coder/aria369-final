@@ -1,0 +1,1023 @@
+{
+ "n_total": 856,
+ "n_excluidas": 19,
+ "n_train": 684,
+ "n_test": 172,
+ "comparacion": [
+  {
+   "modelo": "BoW + Naive Bayes",
+   "accuracy_cv": 0.7134714469729498,
+   "accuracy_sd": 0.031252837941016715,
+   "f1_macro_cv": 0.7078222562727505,
+   "f1_sd": 0.030068926107209275
+  },
+  {
+   "modelo": "TF-IDF + Naive Bayes",
+   "accuracy_cv": 0.7222627737226277,
+   "accuracy_sd": 0.026928272621455075,
+   "f1_macro_cv": 0.715748020996503,
+   "f1_sd": 0.032122606708102394
+  },
+  {
+   "modelo": "TF-IDF + SVM",
+   "accuracy_cv": 0.7456526406182911,
+   "accuracy_sd": 0.02333694628680828,
+   "f1_macro_cv": 0.7480122940317785,
+   "f1_sd": 0.021057237415447266
+  },
+  {
+   "modelo": "TF-IDF palabras+caracteres + SVM",
+   "accuracy_cv": 0.7924001717475312,
+   "accuracy_sd": 0.005718831744361493,
+   "f1_macro_cv": 0.7831756789821807,
+   "f1_sd": 0.009812513909879415
+  }
+ ],
+ "grid_c": [
+  {
+   "C": 0.1,
+   "f1_macro_cv": 0.773765470597514
+  },
+  {
+   "C": 0.3,
+   "f1_macro_cv": 0.7890505554816701
+  },
+  {
+   "C": 1.0,
+   "f1_macro_cv": 0.7831756789821807
+  },
+  {
+   "C": 3.0,
+   "f1_macro_cv": 0.7890121954069322
+  },
+  {
+   "C": 10.0,
+   "f1_macro_cv": 0.7924862703515956
+  }
+ ],
+ "mejor_c": 10.0,
+ "test": {
+  "accuracy": 0.7674418604651163,
+  "precision_macro": 0.786141774891775,
+  "recall_macro": 0.7645833333333334,
+  "f1_macro": 0.7658413216545199
+ },
+ "reporte": {
+  "afirmacion": {
+   "precision": 0.625,
+   "recall": 0.625,
+   "f1-score": 0.625,
+   "support": 8.0
+  },
+  "agradecimiento": {
+   "precision": 0.7,
+   "recall": 0.7777777777777778,
+   "f1-score": 0.7368421052631579,
+   "support": 9.0
+  },
+  "branding": {
+   "precision": 0.7272727272727273,
+   "recall": 0.8888888888888888,
+   "f1-score": 0.8,
+   "support": 9.0
+  },
+  "compartir_imagen": {
+   "precision": 0.875,
+   "recall": 0.7777777777777778,
+   "f1-score": 0.8235294117647058,
+   "support": 9.0
+  },
+  "comunicacion_corporativa": {
+   "precision": 0.8181818181818182,
+   "recall": 1.0,
+   "f1-score": 0.9,
+   "support": 9.0
+  },
+  "contacto_agenda": {
+   "precision": 0.75,
+   "recall": 0.6666666666666666,
+   "f1-score": 0.7058823529411765,
+   "support": 9.0
+  },
+  "contenido_audiovisual": {
+   "precision": 0.75,
+   "recall": 0.75,
+   "f1-score": 0.75,
+   "support": 8.0
+  },
+  "cotizacion": {
+   "precision": 0.8571428571428571,
+   "recall": 0.75,
+   "f1-score": 0.8,
+   "support": 8.0
+  },
+  "despedida": {
+   "precision": 0.8571428571428571,
+   "recall": 0.6666666666666666,
+   "f1-score": 0.75,
+   "support": 9.0
+  },
+  "estrategia_visual": {
+   "precision": 0.8888888888888888,
+   "recall": 0.8888888888888888,
+   "f1-score": 0.8888888888888888,
+   "support": 9.0
+  },
+  "eventos": {
+   "precision": 0.8333333333333334,
+   "recall": 0.625,
+   "f1-score": 0.7142857142857143,
+   "support": 8.0
+  },
+  "experiencia_clientes": {
+   "precision": 0.4444444444444444,
+   "recall": 0.4444444444444444,
+   "f1-score": 0.4444444444444444,
+   "support": 9.0
+  },
+  "fuera_de_dominio": {
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1-score": 0.6666666666666666,
+   "support": 8.0
+  },
+  "impresos_pop": {
+   "precision": 0.75,
+   "recall": 0.75,
+   "f1-score": 0.75,
+   "support": 8.0
+  },
+  "interiorismo_atenea": {
+   "precision": 0.8,
+   "recall": 0.8888888888888888,
+   "f1-score": 0.8421052631578947,
+   "support": 9.0
+  },
+  "proceso_brief": {
+   "precision": 0.6,
+   "recall": 0.75,
+   "f1-score": 0.6666666666666666,
+   "support": 8.0
+  },
+  "saludo": {
+   "precision": 1.0,
+   "recall": 0.875,
+   "f1-score": 0.9333333333333333,
+   "support": 8.0
+  },
+  "servicio_no_ofrecido": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1-score": 1.0,
+   "support": 9.0
+  },
+  "servicios_general": {
+   "precision": 0.5714285714285714,
+   "recall": 0.8888888888888888,
+   "f1-score": 0.6956521739130435,
+   "support": 9.0
+  },
+  "tiempos": {
+   "precision": 0.875,
+   "recall": 0.7777777777777778,
+   "f1-score": 0.8235294117647058,
+   "support": 9.0
+  },
+  "accuracy": 0.7674418604651163,
+  "macro avg": {
+   "precision": 0.786141774891775,
+   "recall": 0.7645833333333334,
+   "f1-score": 0.7658413216545199,
+   "support": 172.0
+  },
+  "weighted avg": {
+   "precision": 0.7854072284304843,
+   "recall": 0.7674418604651163,
+   "f1-score": 0.7671249157957046,
+   "support": 172.0
+  }
+ },
+ "errores": [
+  {
+   "texto": "Cerrar",
+   "real": "despedida",
+   "predicha": "afirmacion",
+   "confianza": 0.12488728683929404
+  },
+  {
+   "texto": "Hello",
+   "real": "saludo",
+   "predicha": "experiencia_clientes",
+   "confianza": 0.20886953719205464
+  },
+  {
+   "texto": "¿Me comunican con ventas?",
+   "real": "contacto_agenda",
+   "predicha": "comunicacion_corporativa",
+   "confianza": 0.3356696660320398
+  },
+  {
+   "texto": "Necesito trípticos",
+   "real": "impresos_pop",
+   "predicha": "branding",
+   "confianza": 0.1915292770574709
+  },
+  {
+   "texto": "Es todo, gracias",
+   "real": "despedida",
+   "predicha": "agradecimiento",
+   "confianza": 0.6805508173587572
+  },
+  {
+   "texto": "Gracias por responder tan rápido",
+   "real": "agradecimiento",
+   "predicha": "tiempos",
+   "confianza": 0.3630722971652147
+  },
+  {
+   "texto": "¿Para cuándo estaría?",
+   "real": "tiempos",
+   "predicha": "experiencia_clientes",
+   "confianza": 0.42315556759537803
+  },
+  {
+   "texto": "¿Cómo quedó el fútbol?",
+   "real": "fuera_de_dominio",
+   "predicha": "proceso_brief",
+   "confianza": 0.6449113411417328
+  },
+  {
+   "texto": "Perfecto, muy amable",
+   "real": "agradecimiento",
+   "predicha": "afirmacion",
+   "confianza": 0.45626523038655326
+  },
+  {
+   "texto": "Les envío una fotografía",
+   "real": "compartir_imagen",
+   "predicha": "contenido_audiovisual",
+   "confianza": 0.45290193959152847
+  },
+  {
+   "texto": "Por supuesto",
+   "real": "afirmacion",
+   "predicha": "cotizacion",
+   "confianza": 0.5306182800408676
+  },
+  {
+   "texto": "Me retiro, gracias",
+   "real": "despedida",
+   "predicha": "agradecimiento",
+   "confianza": 0.7836725013011245
+  },
+  {
+   "texto": "¿Qué los distingue?",
+   "real": "experiencia_clientes",
+   "predicha": "servicios_general",
+   "confianza": 0.11530818700789136
+  },
+  {
+   "texto": "Inauguración de oficinas",
+   "real": "eventos",
+   "predicha": "interiorismo_atenea",
+   "confianza": 0.6774308653314357
+  },
+  {
+   "texto": "¿Por qué debería contratarlos?",
+   "real": "experiencia_clientes",
+   "predicha": "proceso_brief",
+   "confianza": 0.4576629234049922
+  },
+  {
+   "texto": "Podcast corporativo",
+   "real": "contenido_audiovisual",
+   "predicha": "impresos_pop",
+   "confianza": 0.15691732937698286
+  },
+  {
+   "texto": "Te comparto el logotipo actual",
+   "real": "compartir_imagen",
+   "predicha": "branding",
+   "confianza": 0.5187545234051921
+  },
+  {
+   "texto": "Sí, gracias",
+   "real": "afirmacion",
+   "predicha": "agradecimiento",
+   "confianza": 0.7298931953543646
+  },
+  {
+   "texto": "¿Tienen horario de atención?",
+   "real": "contacto_agenda",
+   "predicha": "experiencia_clientes",
+   "confianza": 0.292883982312508
+  },
+  {
+   "texto": "¿Cuándo empezarían?",
+   "real": "tiempos",
+   "predicha": "experiencia_clientes",
+   "confianza": 0.5345862793840312
+  },
+  {
+   "texto": "¿Cuál es su trayectoria?",
+   "real": "experiencia_clientes",
+   "predicha": "contacto_agenda",
+   "confianza": 0.13349766401198387
+  },
+  {
+   "texto": "Buscamos concepto para una expo",
+   "real": "eventos",
+   "predicha": "estrategia_visual",
+   "confianza": 0.6698166050668751
+  },
+  {
+   "texto": "¿Dan clases de guitarra?",
+   "real": "fuera_de_dominio",
+   "predicha": "contacto_agenda",
+   "confianza": 0.15950650225865382
+  },
+  {
+   "texto": "¿Cuánto cuestan los displays?",
+   "real": "cotizacion",
+   "predicha": "impresos_pop",
+   "confianza": 0.3639725069794507
+  },
+  {
+   "texto": "¿Tienen servicio de limpieza?",
+   "real": "fuera_de_dominio",
+   "predicha": "servicios_general",
+   "confianza": 0.7956553643342493
+  },
+  {
+   "texto": "¿Qué tengo que mandarles?",
+   "real": "proceso_brief",
+   "predicha": "compartir_imagen",
+   "confianza": 0.42888388449204884
+  },
+  {
+   "texto": "Queremos un look and feel para la marca",
+   "real": "estrategia_visual",
+   "predicha": "branding",
+   "confianza": 0.6421170995835694
+  },
+  {
+   "texto": "Me pueden diseñar un isotipo",
+   "real": "branding",
+   "predicha": "servicios_general",
+   "confianza": 0.2454725602557402
+  },
+  {
+   "texto": "Experiencia para invitados VIP",
+   "real": "eventos",
+   "predicha": "experiencia_clientes",
+   "confianza": 0.7438960715670497
+  },
+  {
+   "texto": "Diseño editorial de un libro",
+   "real": "impresos_pop",
+   "predicha": "interiorismo_atenea",
+   "confianza": 0.5014185563823299
+  },
+  {
+   "texto": "¿Precio de un video institucional?",
+   "real": "cotizacion",
+   "predicha": "contenido_audiovisual",
+   "confianza": 0.6643376243317646
+  },
+  {
+   "texto": "¿En qué son buenos?",
+   "real": "servicios_general",
+   "predicha": "afirmacion",
+   "confianza": 0.48025087161585134
+  },
+  {
+   "texto": "¿Me explicas cómo funciona su servicio?",
+   "real": "proceso_brief",
+   "predicha": "servicios_general",
+   "confianza": 0.42032007720732356
+  },
+  {
+   "texto": "¿Por qué elegirlos?",
+   "real": "experiencia_clientes",
+   "predicha": "servicios_general",
+   "confianza": 0.1457817888187482
+  },
+  {
+   "texto": "Quiero ver su trabajo",
+   "real": "experiencia_clientes",
+   "predicha": "servicios_general",
+   "confianza": 0.4242329851498612
+  },
+  {
+   "texto": "¿Cómo invierto en la bolsa?",
+   "real": "fuera_de_dominio",
+   "predicha": "proceso_brief",
+   "confianza": 0.6677159039248344
+  },
+  {
+   "texto": "Queremos un documental corto de la empresa",
+   "real": "contenido_audiovisual",
+   "predicha": "eventos",
+   "confianza": 0.22271891979928676
+  },
+  {
+   "texto": "Queremos un comedor para empleados",
+   "real": "interiorismo_atenea",
+   "predicha": "comunicacion_corporativa",
+   "confianza": 0.44189049384669044
+  },
+  {
+   "texto": "¿Cuál es su teléfono?",
+   "real": "contacto_agenda",
+   "predicha": "proceso_brief",
+   "confianza": 0.12306453634235837
+  },
+  {
+   "texto": "Sale",
+   "real": "afirmacion",
+   "predicha": "despedida",
+   "confianza": 0.39690911411057195
+  }
+ ],
+ "reglas_vs_clf_prueba": {
+  "reglas": 0.6257668711656442,
+  "clasificador": 0.7668711656441718,
+  "n": 163
+ },
+ "umbral": 0.1,
+ "curva_umbral": [
+  {
+   "umbral": 0.1,
+   "dentro_aceptadas": 1.0,
+   "dentro_aciertos_aceptados": 0.7804878048780488,
+   "fuera_rechazadas": 0.5333333333333333
+  },
+  {
+   "umbral": 0.15,
+   "dentro_aceptadas": 0.9695121951219512,
+   "dentro_aciertos_aceptados": 0.7804878048780488,
+   "fuera_rechazadas": 0.5333333333333333
+  },
+  {
+   "umbral": 0.2,
+   "dentro_aceptadas": 0.9451219512195121,
+   "dentro_aciertos_aceptados": 0.7682926829268293,
+   "fuera_rechazadas": 0.6
+  },
+  {
+   "umbral": 0.25,
+   "dentro_aceptadas": 0.926829268292683,
+   "dentro_aciertos_aceptados": 0.7682926829268293,
+   "fuera_rechazadas": 0.6
+  },
+  {
+   "umbral": 0.3,
+   "dentro_aceptadas": 0.9085365853658537,
+   "dentro_aciertos_aceptados": 0.7560975609756098,
+   "fuera_rechazadas": 0.6666666666666666
+  },
+  {
+   "umbral": 0.35,
+   "dentro_aceptadas": 0.8902439024390244,
+   "dentro_aciertos_aceptados": 0.7439024390243902,
+   "fuera_rechazadas": 0.8
+  },
+  {
+   "umbral": 0.4,
+   "dentro_aceptadas": 0.8475609756097561,
+   "dentro_aciertos_aceptados": 0.7195121951219512,
+   "fuera_rechazadas": 0.8666666666666667
+  },
+  {
+   "umbral": 0.45,
+   "dentro_aceptadas": 0.7682926829268293,
+   "dentro_aciertos_aceptados": 0.6707317073170732,
+   "fuera_rechazadas": 0.8666666666666667
+  },
+  {
+   "umbral": 0.5,
+   "dentro_aceptadas": 0.676829268292683,
+   "dentro_aciertos_aceptados": 0.6036585365853658,
+   "fuera_rechazadas": 0.9333333333333333
+  },
+  {
+   "umbral": 0.55,
+   "dentro_aceptadas": 0.6158536585365854,
+   "dentro_aciertos_aceptados": 0.5670731707317073,
+   "fuera_rechazadas": 0.9333333333333333
+  },
+  {
+   "umbral": 0.6,
+   "dentro_aceptadas": 0.5060975609756098,
+   "dentro_aciertos_aceptados": 0.4573170731707317,
+   "fuera_rechazadas": 0.9333333333333333
+  }
+ ],
+ "fuera_dominio": [
+  {
+   "texto": "¿Qué clima hará mañana?",
+   "prediccion": "despedida",
+   "confianza": 0.36388503415522894
+  },
+  {
+   "texto": "¿Venden computadoras?",
+   "prediccion": "fuera_de_dominio",
+   "confianza": 0.7579688766128313
+  },
+  {
+   "texto": "¿Quién ganó el partido?",
+   "prediccion": "fuera_de_dominio",
+   "confianza": 0.19467406823067135
+  },
+  {
+   "texto": "Recomiéndame un restaurante",
+   "prediccion": "fuera_de_dominio",
+   "confianza": 0.5966362720075875
+  },
+  {
+   "texto": "¿Cuál es la capital de Francia?",
+   "prediccion": "proceso_brief",
+   "confianza": 0.15334457791021477
+  },
+  {
+   "texto": "Necesito un plomero",
+   "prediccion": "branding",
+   "confianza": 0.30423029468804447
+  },
+  {
+   "texto": "¿Venden seguros de auto?",
+   "prediccion": "fuera_de_dominio",
+   "confianza": 0.549011467373833
+  },
+  {
+   "texto": "Quiero comprar un celular",
+   "prediccion": "fuera_de_dominio",
+   "confianza": 0.40599863497920213
+  },
+  {
+   "texto": "¿Hacen tareas de matemáticas?",
+   "prediccion": "servicios_general",
+   "confianza": 0.6681496592371876
+  },
+  {
+   "texto": "¿Cuánto está el dólar?",
+   "prediccion": "tiempos",
+   "confianza": 0.466297894690462
+  },
+  {
+   "texto": "Busco trabajo de chofer",
+   "prediccion": "fuera_de_dominio",
+   "confianza": 0.22580722916129425
+  },
+  {
+   "texto": "¿Tienen pizzas?",
+   "prediccion": "experiencia_clientes",
+   "confianza": 0.34671489794832483
+  },
+  {
+   "texto": "Me duele la cabeza",
+   "prediccion": "fuera_de_dominio",
+   "confianza": 0.16161813476981876
+  },
+  {
+   "texto": "¿Qué hora es en Japón?",
+   "prediccion": "fuera_de_dominio",
+   "confianza": 0.4541443127153787
+  },
+  {
+   "texto": "Quiero rentar un departamento",
+   "prediccion": "contacto_agenda",
+   "confianza": 0.29920121776113995
+  }
+ ],
+ "externa": [
+  {
+   "texto": "Hola, buenas tardes",
+   "esperada": "saludo",
+   "clasificador": "saludo",
+   "confianza": 0.8466002429277356,
+   "reglas": "saludo"
+  },
+  {
+   "texto": "¿Qué servicios ofrecen?",
+   "esperada": "servicios_general",
+   "clasificador": "servicios_general",
+   "confianza": 0.8554249320124022,
+   "reglas": "servicios_general"
+  },
+  {
+   "texto": "Muchas gracias, hasta luego",
+   "esperada": "despedida",
+   "clasificador": "despedida",
+   "confianza": 0.7393689015038762,
+   "reglas": "despedida"
+  },
+  {
+   "texto": "Buenos días",
+   "esperada": "saludo",
+   "clasificador": "saludo",
+   "confianza": 0.708920456703719,
+   "reglas": "saludo"
+  },
+  {
+   "texto": "Necesito una campaña de comunicación interna para los empleados de planta",
+   "esperada": "comunicacion_corporativa",
+   "clasificador": "comunicacion_corporativa",
+   "confianza": 0.8653119298797962,
+   "reglas": "comunicacion_corporativa"
+  },
+  {
+   "texto": "¿Cómo trabajan?",
+   "esperada": "proceso_brief",
+   "clasificador": "proceso_brief",
+   "confianza": 0.7431319566770823,
+   "reglas": "proceso_brief"
+  },
+  {
+   "texto": "Gracias",
+   "esperada": "agradecimiento",
+   "clasificador": "agradecimiento",
+   "confianza": 0.8269531743314171,
+   "reglas": "agradecimiento"
+  },
+  {
+   "texto": "Queremos crear nuestra marca y el logotipo",
+   "esperada": "branding",
+   "clasificador": "branding",
+   "confianza": 0.8165431322260412,
+   "reglas": "branding"
+  },
+  {
+   "texto": "¿Cuánto cuesta?",
+   "esperada": "cotizacion",
+   "clasificador": "cotizacion",
+   "confianza": 0.817219602871381,
+   "reglas": "cotizacion"
+  },
+  {
+   "texto": "Sí, por favor",
+   "esperada": "afirmacion",
+   "clasificador": "afirmacion",
+   "confianza": 0.6870265912287052,
+   "reglas": "afirmacion"
+  },
+  {
+   "texto": "Busco dirección creativa para que todas nuestras piezas sean coherentes",
+   "esperada": "estrategia_visual",
+   "clasificador": "estrategia_visual",
+   "confianza": 0.8623831000664055,
+   "reglas": "estrategia_visual"
+  },
+  {
+   "texto": "¿Con quién han trabajado?",
+   "esperada": "experiencia_clientes",
+   "clasificador": "experiencia_clientes",
+   "confianza": 0.6281281865643613,
+   "reglas": "experiencia_clientes"
+  },
+  {
+   "texto": "Excelente, es todo",
+   "esperada": "despedida",
+   "clasificador": "agradecimiento",
+   "confianza": 0.21647729114753128,
+   "reglas": "despedida"
+  },
+  {
+   "texto": "Hola",
+   "esperada": "saludo",
+   "clasificador": "saludo",
+   "confianza": 0.8385053959656794,
+   "reglas": "saludo"
+  },
+  {
+   "texto": "Necesitamos un video institucional y contenido para redes sociales",
+   "esperada": "contenido_audiovisual",
+   "clasificador": "contenido_audiovisual",
+   "confianza": 0.8488624469315781,
+   "reglas": "contenido_audiovisual"
+  },
+  {
+   "texto": "¿Cuánto tiempo tardan?",
+   "esperada": "tiempos",
+   "clasificador": "tiempos",
+   "confianza": 0.8943282783513347,
+   "reglas": "tiempos"
+  },
+  {
+   "texto": "Estamos organizando un evento corporativo por el aniversario de la empresa",
+   "esperada": "eventos",
+   "clasificador": "eventos",
+   "confianza": 0.8393689382204326,
+   "reglas": "eventos"
+  },
+  {
+   "texto": "¿Qué necesito para empezar?",
+   "esperada": "proceso_brief",
+   "clasificador": "proceso_brief",
+   "confianza": 0.5712735062313874,
+   "reglas": "proceso_brief"
+  },
+  {
+   "texto": "Quiero agendar una reunión con un asesor",
+   "esperada": "contacto_agenda",
+   "clasificador": "contacto_agenda",
+   "confianza": 0.7996780482399688,
+   "reglas": "contacto_agenda"
+  },
+  {
+   "texto": "Hola, ¿hacen displays y exhibidores para punto de venta?",
+   "esperada": "impresos_pop",
+   "clasificador": "impresos_pop",
+   "confianza": 0.6965811777927409,
+   "reglas": "impresos_pop"
+  },
+  {
+   "texto": "¿Cuál es el precio de un exhibidor?",
+   "esperada": "cotizacion",
+   "clasificador": "cotizacion",
+   "confianza": 0.5667168285493083,
+   "reglas": "cotizacion"
+  },
+  {
+   "texto": "No por ahora, gracias",
+   "esperada": "agradecimiento",
+   "clasificador": "despedida",
+   "confianza": 0.44205729834189283,
+   "reglas": "agradecimiento"
+  },
+  {
+   "texto": "¿Hacen relaciones públicas?",
+   "esperada": "servicio_no_ofrecido",
+   "clasificador": "servicio_no_ofrecido",
+   "confianza": 0.77190486899306,
+   "reglas": "servicio_no_ofrecido"
+  },
+  {
+   "texto": "¿Y activaciones BTL?",
+   "esperada": "servicio_no_ofrecido",
+   "clasificador": "servicio_no_ofrecido",
+   "confianza": 0.757628377539814,
+   "reglas": "servicio_no_ofrecido"
+  },
+  {
+   "texto": "Entonces me interesa branding",
+   "esperada": "branding",
+   "clasificador": "branding",
+   "confianza": 0.5049776522620453,
+   "reglas": "branding"
+  },
+  {
+   "texto": "Necesito diseño de interiores para nuestras oficinas",
+   "esperada": "interiorismo_atenea",
+   "clasificador": "interiorismo_atenea",
+   "confianza": 0.8767981155040244,
+   "reglas": "interiorismo_atenea"
+  },
+  {
+   "texto": "Gracias, adiós",
+   "esperada": "despedida",
+   "clasificador": "despedida",
+   "confianza": 0.48993786498534353,
+   "reglas": "despedida"
+  },
+  {
+   "texto": "Quiero una cotisacion",
+   "esperada": "cotizacion",
+   "clasificador": "servicio_no_ofrecido",
+   "confianza": 0.3274807879145042,
+   "reglas": "cotizacion"
+  },
+  {
+   "texto": "¿Ofresen fotografia?",
+   "esperada": "contenido_audiovisual",
+   "clasificador": "contenido_audiovisual",
+   "confianza": 0.6361982903382336,
+   "reglas": "contenido_audiovisual"
+  },
+  {
+   "texto": "Bye",
+   "esperada": "despedida",
+   "clasificador": "despedida",
+   "confianza": 0.7844460768064807,
+   "reglas": "despedida"
+  },
+  {
+   "texto": "¿Qué clima hará mañana?",
+   "esperada": "fuera_de_dominio",
+   "clasificador": "despedida",
+   "confianza": 0.36388503415522894,
+   "reglas": "fuera_de_dominio"
+  },
+  {
+   "texto": "¿Venden computadoras?",
+   "esperada": "fuera_de_dominio",
+   "clasificador": "fuera_de_dominio",
+   "confianza": 0.7579688766128313,
+   "reglas": "fuera_de_dominio"
+  },
+  {
+   "texto": "Ok, ¿qué servicios tienen?",
+   "esperada": "servicios_general",
+   "clasificador": "servicios_general",
+   "confianza": 0.7481513495274836,
+   "reglas": "servicios_general"
+  },
+  {
+   "texto": "No quiero un logo, quiero un video",
+   "esperada": "contenido_audiovisual",
+   "clasificador": "contenido_audiovisual",
+   "confianza": 0.4382989827828164,
+   "reglas": "contenido_audiovisual"
+  },
+  {
+   "texto": "Necesito branding, un evento y material impreso, ¿cuánto cuesta todo?",
+   "esperada": "cotizacion",
+   "clasificador": "cotizacion",
+   "confianza": 0.6413357994322675,
+   "reglas": "cotizacion"
+  },
+  {
+   "texto": "Sí, agendemos",
+   "esperada": "contacto_agenda",
+   "clasificador": "contacto_agenda",
+   "confianza": 0.5372855789138422,
+   "reglas": "contacto_agenda"
+  },
+  {
+   "texto": "Gracias, es todo",
+   "esperada": "despedida",
+   "clasificador": "agradecimiento",
+   "confianza": 0.6805508173587572,
+   "reglas": "despedida"
+  },
+  {
+   "texto": "Quiero que la gente reconozca mi empresa",
+   "esperada": "branding",
+   "clasificador": "branding",
+   "confianza": 0.6138147112100221,
+   "reglas": "impresos_pop"
+  },
+  {
+   "texto": "¿Cuánto cuesta el branding?",
+   "esperada": "cotizacion",
+   "clasificador": "cotizacion",
+   "confianza": 0.6423888476940512,
+   "reglas": "cotizacion"
+  },
+  {
+   "texto": "¿Y eso cuánto tarda?",
+   "esperada": "tiempos",
+   "clasificador": "tiempos",
+   "confianza": 0.8432805873242041,
+   "reglas": "tiempos"
+  },
+  {
+   "texto": "No me gustó mi logo actual, ¿pueden renovarlo?",
+   "esperada": "branding",
+   "clasificador": "branding",
+   "confianza": 0.54825355572768,
+   "reglas": "fuera_de_dominio"
+  },
+  {
+   "texto": "Do you offer video production?",
+   "esperada": "contenido_audiovisual",
+   "clasificador": "contenido_audiovisual",
+   "confianza": 0.8179754193127973,
+   "reglas": "contenido_audiovisual"
+  }
+ ],
+ "externa_acc": {
+  "reglas": 0.9523809523809523,
+  "clasificador": 0.8809523809523809
+ },
+ "trazas": [
+  {
+   "original": "¿Cuánto cuestan los videos institucionales?",
+   "normalizado": "cuanto cuestan los videos institucionales",
+   "tokens": [
+    "cuanto",
+    "cuestan",
+    "los",
+    "videos",
+    "institucionales"
+   ],
+   "sin_stopwords": [
+    "cuanto",
+    "cuestan",
+    "videos",
+    "institucionales"
+   ],
+   "raices": [
+    "cuant",
+    "cuest",
+    "vide",
+    "institucional"
+   ]
+  },
+  {
+   "original": "No me gustó mi logo actual, ¿pueden renovarlo?",
+   "normalizado": "no me gusto mi logo actual pueden renovarlo",
+   "tokens": [
+    "no",
+    "me",
+    "gusto",
+    "mi",
+    "logo",
+    "actual",
+    "pueden",
+    "renovarlo"
+   ],
+   "sin_stopwords": [
+    "no",
+    "gusto",
+    "logo",
+    "actual",
+    "pueden",
+    "renovarlo"
+   ],
+   "raices": [
+    "no",
+    "gust",
+    "log",
+    "actual",
+    "pued",
+    "renov"
+   ]
+  },
+  {
+   "original": "Necesitamos señalética de seguridad para la planta",
+   "normalizado": "necesitamos senaletica de seguridad para la planta",
+   "tokens": [
+    "necesitamos",
+    "senaletica",
+    "de",
+    "seguridad",
+    "para",
+    "la",
+    "planta"
+   ],
+   "sin_stopwords": [
+    "necesitamos",
+    "senaletica",
+    "seguridad",
+    "planta"
+   ],
+   "raices": [
+    "necesit",
+    "senalet",
+    "segur",
+    "plant"
+   ]
+  }
+ ],
+ "hibrido": {
+  "tabla": [
+   {
+    "umbral": 0.0,
+    "prueba": 0.7674418604651163,
+    "avance1": 0.8809523809523809,
+    "fuera_rechazadas": 0.5333333333333333
+   },
+   {
+    "umbral": 0.2,
+    "prueba": 0.7790697674418605,
+    "avance1": 0.8809523809523809,
+    "fuera_rechazadas": 0.6
+   },
+   {
+    "umbral": 0.3,
+    "prueba": 0.7732558139534884,
+    "avance1": 0.9047619047619048,
+    "fuera_rechazadas": 0.6
+   },
+   {
+    "umbral": 0.35,
+    "prueba": 0.7732558139534884,
+    "avance1": 0.9285714285714286,
+    "fuera_rechazadas": 0.7333333333333333
+   },
+   {
+    "umbral": 0.4,
+    "prueba": 0.7674418604651163,
+    "avance1": 0.9523809523809523,
+    "fuera_rechazadas": 0.8
+   },
+   {
+    "umbral": 0.45,
+    "prueba": 0.7325581395348837,
+    "avance1": 0.9761904761904762,
+    "fuera_rechazadas": 0.8
+   },
+   {
+    "umbral": 0.5,
+    "prueba": 0.7151162790697675,
+    "avance1": 0.9761904761904762,
+    "fuera_rechazadas": 0.8
+   }
+  ],
+  "umbral": 0.4,
+  "prueba": 0.7674418604651163,
+  "avance1": 0.9523809523809523,
+  "fuera_rechazadas": 0.8
+ }
+}

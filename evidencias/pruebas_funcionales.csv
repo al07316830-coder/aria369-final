@@ -1,0 +1,17 @@
+id,caso,entrada,esperado,obtenido,http,ms,estado
+P01,Texto conocido,Queremos renovar el logotipo de la empresa,Intención branding y respuesta de Branding,"branding (SVM, 0.794) · D5",200,60.4,aprobado
+P02a,Foto válida · logotipo,— + imagen,Clase logotipo y servicio correspondiente,logotipo (0.967) · D4,200,121.0,aprobado
+P02b,Foto válida · punto_de_venta,— + imagen,Clase punto_de_venta y servicio correspondiente,punto_de_venta (0.968) · D4,200,113.7,aprobado
+P02c,Foto válida · espacio_evento,— + imagen,Clase espacio_evento y servicio correspondiente,espacio_evento (1.0) · D4,200,126.5,aprobado
+P02d,Foto válida · oficina,— + imagen,Clase oficina y servicio correspondiente,oficina (0.985) · D4,200,118.2,aprobado
+P03,Texto + foto,¿Cuánto cuesta un evento en este lugar? + imagen,Respuesta coordinada: Events + política de cotización (D3),D3 · espacio_evento + cotizacion,200,112.7,aprobado
+P04,Sin entrada,  ,HTTP 400 con advertencia comprensible,400 · Escribe una consulta o adjunta una imagen.,400,2.6,aprobado
+P05,Archivo inválido,mira esto + imagen,Rechazo controlado (R2),400 · No pude analizar la imagen: El archivo no es una imagen válida.,400,29.7,aprobado
+P05b,Formato no admitido (GIF),— + imagen,Rechazo controlado,"400 · No pude analizar la imagen: Formato GIF no admitido. Usa JPG, PNG o WEBP.",400,3.0,aprobado
+P06,Archivo mayor a 5 MB,— + imagen,HTTP 413,413 · El archivo supera el máximo de 5 MB.,413,17.4,aprobado
+P07,Foto ambigua (baja confianza),— + imagen,Advertencia de incertidumbre con 2 opciones (D2),D2 · punto_de_venta 0.572 / espacio_evento 0.303,200,89.3,aprobado
+P07b,Texto contradice la foto,Les comparto una imagen de nuestra tienda + imagen,Pedir confirmación antes de canalizar (D1),D1 · imagen oficina 0.985,200,100.4,aprobado
+P09,Clave de API incorrecta,hola,HTTP 401,401 · No autorizado. Falta o es incorrecta la clave X-API-Key.,401,2.2,aprobado
+P10,Fuera de dominio,¿Me recomiendas una aseguradora para mi coche?,No se atiende como consulta del negocio,fuera_de_dominio · D5,200,10.2,aprobado
+P11,Conversación completa (5 turnos),video → tiempos → fecha → sí → correo,"Brief con servicio, fecha y contacto entregado al consultor",D5→D5→D5→D5→R3 · brief_entregado,200,36.8,aprobado
+P12,Monitoreo,—,Contadores y latencias,19 solicitudes registradas,200,1.8,aprobado

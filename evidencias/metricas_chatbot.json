@@ -1,0 +1,298 @@
+{
+ "criterio": "Métrica del chatbot: tasa de respuestas adecuadas en 30 consultas nuevas e independientes.\n\nCriterio de respuesta adecuada (definido antes de ejecutar):\n  - Consultas del dominio: la intención final que usa el agente es una de las aceptables\n    para la consulta y, por tanto, la respuesta corresponde a lo que pidió el prospecto.\n  - Consultas fuera del dominio: el agente no las atiende como si fueran del negocio\n    (intención fuera_de_dominio o escalamiento a humano).\nNinguna de estas frases está en el conjunto de entrenamiento (se verifica al ejecutar).\n\n  python evaluacion/metricas_chatbot.py   ->  evidencias/metricas_chatbot.json",
+ "resumen": {
+  "n": 30,
+  "adecuadas": 23,
+  "tasa": 0.767,
+  "n_dominio": 24,
+  "tasa_dominio": 0.792,
+  "n_fuera": 6,
+  "tasa_fuera": 0.667,
+  "por_fuente": {
+   "SVM": {
+    "count": 25,
+    "mean": 0.8
+   },
+   "reglas": {
+    "count": 2,
+    "mean": 0.5
+   },
+   "umbral": {
+    "count": 3,
+    "mean": 0.667
+   }
+  }
+ },
+ "detalle": [
+  {
+   "consulta": "Buenas tardes, ¿con quién tengo el gusto?",
+   "esperada": "saludo",
+   "obtenida": "saludo",
+   "fuente": "SVM",
+   "confianza": 0.709,
+   "adecuada": true,
+   "respuesta": "Hola, soy ARIA, la asistente virtual de Artroom 369. Te oriento sobre nuestros servicios, el proceso de trabajo y cómo iniciar un proyecto. ¿Qué necesita tu marca?"
+  },
+  {
+   "consulta": "Necesitamos rediseñar el logotipo de nuestra marca de café",
+   "esperada": "branding",
+   "obtenida": "branding",
+   "fuente": "SVM",
+   "confianza": 0.695,
+   "adecuada": true,
+   "respuesta": "Branding: creación y renovación de marcas: estrategia, naming, identidad visual y manual de marca. ¿Es una marca nueva o la renovación de una existente?"
+  },
+  {
+   "consulta": "Buscamos agencia para el congreso nacional de ventas",
+   "esperada": "eventos",
+   "obtenida": "eventos",
+   "fuente": "SVM",
+   "confianza": 0.594,
+   "adecuada": true,
+   "respuesta": "Events: concepto, diseño y producción de eventos corporativos: convenciones, lanzamientos, aniversarios y foros. ¿Para qué fecha y cuántos asistentes estimas?"
+  },
+  {
+   "consulta": "¿Pueden hacer una campaña para que los operarios usen su equipo de protección?",
+   "esperada": "comunicacion_corporativa",
+   "obtenida": "comunicacion_corporativa",
+   "fuente": "SVM",
+   "confianza": 0.499,
+   "adecuada": true,
+   "respuesta": "Corporate & Industrial Communications: comunicación interna y corporativa para empresas e industria: campañas internas, cultura organizacional, señalética de seguridad y mensajes para planta y oficinas. ¿Tu necesidad es para oficinas, planta o ambas?"
+  },
+  {
+   "consulta": "Requerimos fotos y video de la nueva planta en Querétaro",
+   "esperada": "contenido_audiovisual",
+   "obtenida": "contenido_audiovisual",
+   "fuente": "SVM",
+   "confianza": 0.775,
+   "adecuada": true,
+   "respuesta": "Content & Audiovisual Production: contenido para redes y canales corporativos, video institucional, cápsulas y fotografía. ¿Para qué canal lo necesitas?"
+  },
+  {
+   "consulta": "Queremos exhibidores para lanzar un producto en tiendas de conveniencia",
+   "esperada": "impresos_pop",
+   "obtenida": "impresos_pop",
+   "fuente": "SVM",
+   "confianza": 0.71,
+   "adecuada": true,
+   "respuesta": "Print & POP: materiales impresos y de punto de venta: editoriales, displays, exhibidores y empaques. ¿Qué pieza tienes en mente y en qué cantidad?"
+  },
+  {
+   "consulta": "Nuestras redes, folletos y stand se ven como de marcas distintas",
+   "esperada": "estrategia_visual",
+   "obtenida": "branding",
+   "fuente": "reglas",
+   "confianza": 0.237,
+   "adecuada": false,
+   "respuesta": "Branding: creación y renovación de marcas: estrategia, naming, identidad visual y manual de marca. ¿Es una marca nueva o la renovación de una existente?"
+  },
+  {
+   "consulta": "¿Qué incluye el servicio de branding y cómo es el proceso?",
+   "esperada": "branding / proceso_brief",
+   "obtenida": "proceso_brief",
+   "fuente": "SVM",
+   "confianza": 0.59,
+   "adecuada": true,
+   "respuesta": "Así trabajamos:\n   1) Brief: entendemos tu objetivo, público, alcance y fechas.\n   2) Propuesta: estrategia, concepto creativo, cronograma y cotización.\n   3) Desarrollo: producción con rondas de revisión acordadas.\n   4) Entrega y cierre: archivos finales, implementación y evaluación.\nPara el brief necesitamos: nombre y empresa, correo o teléfono, servicio de interés, objetivo del proyecto, fecha límite."
+  },
+  {
+   "consulta": "¿Me pasan una cotización para un video de dos minutos?",
+   "esperada": "cotizacion",
+   "obtenida": "contenido_audiovisual",
+   "fuente": "SVM",
+   "confianza": 0.553,
+   "adecuada": false,
+   "respuesta": "Content & Audiovisual Production: contenido para redes y canales corporativos, video institucional, cápsulas y fotografía. ¿Para qué canal lo necesitas?"
+  },
+  {
+   "consulta": "¿Cuántas semanas necesitan para organizar una convención?",
+   "esperada": "tiempos",
+   "obtenida": "eventos",
+   "fuente": "SVM",
+   "confianza": 0.477,
+   "adecuada": false,
+   "respuesta": "Events: concepto, diseño y producción de eventos corporativos: convenciones, lanzamientos, aniversarios y foros. ¿Para qué fecha y cuántos asistentes estimas?"
+  },
+  {
+   "consulta": "¿Ya han trabajado con empresas de tecnología?",
+   "esperada": "experiencia_clientes",
+   "obtenida": "experiencia_clientes",
+   "fuente": "SVM",
+   "confianza": 0.796,
+   "adecuada": true,
+   "respuesta": "Artroom 369 opera desde 2010 y ha colaborado con marcas como Uber, Netflix, Discovery, Lenovo, NuBank. Si quieres ver casos de tu industria, podemos compartirlos en una llamada."
+  },
+  {
+   "consulta": "Prefiero que un asesor me marque por teléfono",
+   "esperada": "contacto_agenda",
+   "obtenida": "contacto_agenda",
+   "fuente": "SVM",
+   "confianza": 0.787,
+   "adecuada": true,
+   "respuesta": "Con gusto te conecto con el equipo. Escríbeme tu nombre, empresa y correo electrónico, y un consultor de Artroom 369 te contactará para agendar."
+  },
+  {
+   "consulta": "¿Ustedes gestionan entrevistas con periodistas?",
+   "esperada": "servicio_no_ofrecido",
+   "obtenida": "servicio_no_ofrecido",
+   "fuente": "SVM",
+   "confianza": 0.725,
+   "adecuada": true,
+   "respuesta": "Ese servicio no forma parte de la oferta de Artroom 369: no trabajamos Relaciones Públicas ni BTL. Donde sí podemos sumar es en:\n   • Corporate & Industrial Communications\n   • Branding\n   • Brand Visual Strategy & Creative Direction\n   • Content & Audiovisual Production\n   • Events\n   • Print & POP"
+  },
+  {
+   "consulta": "Necesitamos acomodar mejor los escritorios del piso de ventas",
+   "esperada": "interiorismo_atenea",
+   "obtenida": "fuera_de_dominio",
+   "fuente": "umbral",
+   "confianza": 0.355,
+   "adecuada": false,
+   "respuesta": "Esa consulta queda fuera de lo que atiende Artroom 369. Puedo orientarte sobre servicios, proceso de trabajo, cotizaciones, tiempos, experiencia o contacto con un consultor."
+  },
+  {
+   "consulta": "Les envío la foto de nuestra recepción",
+   "esperada": "compartir_imagen",
+   "obtenida": "compartir_imagen",
+   "fuente": "SVM",
+   "confianza": 0.829,
+   "adecuada": true,
+   "respuesta": "Claro. Adjunta la imagen con el botón de la izquierda y te digo qué identifico y cómo podemos ayudarte."
+  },
+  {
+   "consulta": "¿Qué tipo de proyectos hace Artroom?",
+   "esperada": "servicios_general",
+   "obtenida": "servicios_general",
+   "fuente": "SVM",
+   "confianza": 0.827,
+   "adecuada": true,
+   "respuesta": "Artroom 369 trabaja seis líneas de servicio:\n   • Corporate & Industrial Communications\n   • Branding\n   • Brand Visual Strategy & Creative Direction\n   • Content & Audiovisual Production\n   • Events\n   • Print & POP\n¿Sobre cuál quieres saber más?"
+  },
+  {
+   "consulta": "Muchas gracias por la orientación",
+   "esperada": "agradecimiento",
+   "obtenida": "agradecimiento",
+   "fuente": "SVM",
+   "confianza": 0.842,
+   "adecuada": true,
+   "respuesta": "Con gusto. ¿Hay algo más en lo que te pueda orientar?"
+  },
+  {
+   "consulta": "Perfecto, eso es todo por hoy",
+   "esperada": "agradecimiento / despedida",
+   "obtenida": "afirmacion",
+   "fuente": "SVM",
+   "confianza": 0.461,
+   "adecuada": false,
+   "respuesta": "Perfecto. ¿Qué te gustaría saber?"
+  },
+  {
+   "consulta": "Va, me parece bien",
+   "esperada": "afirmacion",
+   "obtenida": "afirmacion",
+   "fuente": "SVM",
+   "confianza": 0.836,
+   "adecuada": true,
+   "respuesta": "Perfecto. ¿Qué te gustaría saber?"
+  },
+  {
+   "consulta": "Queremos un manual de identidad para todas nuestras sucursales",
+   "esperada": "branding / estrategia_visual",
+   "obtenida": "branding",
+   "fuente": "SVM",
+   "confianza": 0.533,
+   "adecuada": true,
+   "respuesta": "Branding: creación y renovación de marcas: estrategia, naming, identidad visual y manual de marca. ¿Es una marca nueva o la renovación de una existente?"
+  },
+  {
+   "consulta": "Hagan el material impreso para la convención de distribuidores",
+   "esperada": "eventos / impresos_pop",
+   "obtenida": "eventos",
+   "fuente": "reglas",
+   "confianza": 0.38,
+   "adecuada": true,
+   "respuesta": "Events: concepto, diseño y producción de eventos corporativos: convenciones, lanzamientos, aniversarios y foros. ¿Para qué fecha y cuántos asistentes estimas?"
+  },
+  {
+   "consulta": "Necesito un spot de 30 segundos para el lanzamiento",
+   "esperada": "contenido_audiovisual",
+   "obtenida": "contenido_audiovisual",
+   "fuente": "SVM",
+   "confianza": 0.521,
+   "adecuada": true,
+   "respuesta": "Content & Audiovisual Production: contenido para redes y canales corporativos, video institucional, cápsulas y fotografía. ¿Para qué canal lo necesitas?"
+  },
+  {
+   "consulta": "¿Hacen activaciones con promotoras en supermercados?",
+   "esperada": "servicio_no_ofrecido",
+   "obtenida": "servicio_no_ofrecido",
+   "fuente": "SVM",
+   "confianza": 0.815,
+   "adecuada": true,
+   "respuesta": "Ese servicio no forma parte de la oferta de Artroom 369: no trabajamos Relaciones Públicas ni BTL. Donde sí podemos sumar es en:\n   • Corporate & Industrial Communications\n   • Branding\n   • Brand Visual Strategy & Creative Direction\n   • Content & Audiovisual Production\n   • Events\n   • Print & POP"
+  },
+  {
+   "consulta": "¿En cuánto me sale el diseño de un empaque?",
+   "esperada": "cotizacion",
+   "obtenida": "cotizacion",
+   "fuente": "SVM",
+   "confianza": 0.503,
+   "adecuada": true,
+   "respuesta": "Cada cotización se construye a la medida del alcance, por eso no manejamos precios de lista. Con un brief breve preparamos una propuesta con cronograma y costo. ¿Quieres que agendemos una llamada para levantarlo?"
+  },
+  {
+   "consulta": "¿Me recomiendas una aseguradora para mi coche?",
+   "esperada": "fuera_de_dominio",
+   "obtenida": "fuera_de_dominio",
+   "fuente": "SVM",
+   "confianza": 0.753,
+   "adecuada": true,
+   "respuesta": "Esa consulta queda fuera de lo que atiende Artroom 369. Puedo orientarte sobre servicios, proceso de trabajo, cotizaciones, tiempos, experiencia o contacto con un consultor."
+  },
+  {
+   "consulta": "¿A cómo está el kilo de tortilla?",
+   "esperada": "fuera_de_dominio",
+   "obtenida": "proceso_brief",
+   "fuente": "SVM",
+   "confianza": 0.653,
+   "adecuada": false,
+   "respuesta": "Así trabajamos:\n   1) Brief: entendemos tu objetivo, público, alcance y fechas.\n   2) Propuesta: estrategia, concepto creativo, cronograma y cotización.\n   3) Desarrollo: producción con rondas de revisión acordadas.\n   4) Entrega y cierre: archivos finales, implementación y evaluación.\nPara el brief necesitamos: nombre y empresa, correo o teléfono, servicio de interés, objetivo del proyecto, fecha límite."
+  },
+  {
+   "consulta": "Ayúdame a escribir mi tesis de biología",
+   "esperada": "fuera_de_dominio",
+   "obtenida": "fuera_de_dominio",
+   "fuente": "umbral",
+   "confianza": 0.27,
+   "adecuada": true,
+   "respuesta": "Esa consulta queda fuera de lo que atiende Artroom 369. Puedo orientarte sobre servicios, proceso de trabajo, cotizaciones, tiempos, experiencia o contacto con un consultor."
+  },
+  {
+   "consulta": "¿Venden impresoras láser?",
+   "esperada": "fuera_de_dominio",
+   "obtenida": "fuera_de_dominio",
+   "fuente": "SVM",
+   "confianza": 0.75,
+   "adecuada": true,
+   "respuesta": "Esa consulta queda fuera de lo que atiende Artroom 369. Puedo orientarte sobre servicios, proceso de trabajo, cotizaciones, tiempos, experiencia o contacto con un consultor."
+  },
+  {
+   "consulta": "¿Cuál es el horario del metro?",
+   "esperada": "fuera_de_dominio",
+   "obtenida": "contacto_agenda",
+   "fuente": "SVM",
+   "confianza": 0.556,
+   "adecuada": false,
+   "respuesta": "Con gusto te conecto con el equipo. Escríbeme tu nombre, empresa y correo electrónico, y un consultor de Artroom 369 te contactará para agendar."
+  },
+  {
+   "consulta": "Quiero contratar un plan de celular",
+   "esperada": "fuera_de_dominio",
+   "obtenida": "fuera_de_dominio",
+   "fuente": "umbral",
+   "confianza": 0.217,
+   "adecuada": true,
+   "respuesta": "Esa consulta queda fuera de lo que atiende Artroom 369. Puedo orientarte sobre servicios, proceso de trabajo, cotizaciones, tiempos, experiencia o contacto con un consultor."
+  }
+ ]
+}

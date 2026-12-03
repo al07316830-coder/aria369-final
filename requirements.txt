@@ -1,0 +1,5 @@
+# Interfaz Streamlit. Incluye las dependencias de la API porque la app puede levantar
+# la API Flask de respaldo dentro de su contenedor cuando el túnel no está disponible.
+streamlit==1.67.0
+requests==2.34.2
+-r requirements-api.txt
