@@ -26,7 +26,7 @@ PUERTO_LOCAL = 5055
 MAX_MB = 4
 TIMEOUT = 45
 
-st.set_page_config(page_title="ARIA 369 · Artroom 369", page_icon=":material/auto_awesome:", layout="wide")
+st.set_page_config(page_title="ARIA 369 · Artroom 369", page_icon="aria.png", layout="wide")
 
 st.markdown("""
 <style>
@@ -133,7 +133,11 @@ with st.sidebar:
                 'Los registros técnicos no contienen tus mensajes, imágenes ni correo.</div>', unsafe_allow_html=True)
 
 # --------------------------------------------------------------------- encabezado
-st.markdown('<p class="aria-titulo">ARIA 369</p>', unsafe_allow_html=True)
+_c_logo, _c_tit = st.columns([1, 9], vertical_alignment="center")
+with _c_logo:
+    st.image("aria.png", width=78)
+with _c_tit:
+    st.markdown('<p class="aria-titulo">ARIA 369</p>', unsafe_allow_html=True)
 st.markdown('<p class="aria-sub">Asistente de orientación de <b>Artroom 369</b> · Escríbeme lo que necesitas o comparte '
             'una foto de tu logotipo, tienda, auditorio u oficina.</p>', unsafe_allow_html=True)
 st.markdown("".join(f'<span class="aria-chip">{s}</span>' for s in
@@ -144,7 +148,7 @@ st.caption("ARIA es un asistente con inteligencia artificial: orienta y registra
 
 # --------------------------------------------------------------------- historial
 for m in st.session_state.mensajes:
-    with st.chat_message(m["rol"], avatar=":material/person:" if m["rol"] == "user" else ":material/auto_awesome:"):
+    with st.chat_message(m["rol"], avatar=":material/person:" if m["rol"] == "user" else "aria.png"):
         if m.get("imagen"):
             try:
                 st.image(m["imagen"], width=260)
