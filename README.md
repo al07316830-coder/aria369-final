@@ -7,8 +7,8 @@ Autora: Valeria Giselle Uribe Pérez · Profesor: Erick Ángel Arriaga Hurtado
 
 | Recurso | Enlace |
 |---|---|
-| Aplicación pública (Streamlit Community Cloud) | `https://______.streamlit.app` |
-| Video de demostración | `https://______` |
+| Aplicación pública (Streamlit Community Cloud) | https://aria369-artroom369.streamlit.app |
+| Video de demostración | https://youtu.be/7J8eRPM8Gik |
 | Repositorio de avances anteriores | https://github.com/al07316830-coder/aria369-chatbot |
 
 ## Arquitectura
